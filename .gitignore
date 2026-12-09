@@ -2,3 +2,14 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Keep source captures and local credentials out of Git.
+raw/
+scratch/
+.venv/
+.env
+.env.*
+!.env.example
+*.pdf
+*.htm
+*.html

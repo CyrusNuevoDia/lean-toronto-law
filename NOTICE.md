@@ -11,8 +11,9 @@
   not redistribute complete City PDFs, source page HTML, logos, web code, or
   substantial quotations. No City endorsement is implied.
 - Lean Montréal Law and Lean Canadian Law are method references. No source
-  code was copied from the two projects. No public redistribution licence
-  for this repository has been selected; this is a private local working copy.
+  code was copied from the two projects. No licence for the independently
+  written project code has been selected. This notice grants no additional
+  rights to the project code or City material.
 - The models are a research demonstration, not legal advice, a certification
   of legal compliance or an official consolidation.
 
