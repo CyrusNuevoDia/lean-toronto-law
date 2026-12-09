@@ -12,14 +12,17 @@ python3 tools/audit_findings.py check
 python3 tools/release_chapters.py check
 python3 -m unittest discover -s tests -v
 lake build
-axioms="$(lake env lean tests/Axioms.lean && lake env lean tests/ProvisionAxioms.lean && lake env lean tests/CompanionTrust.lean && lake env lean tests/CompiledLaw.lean)"
+lake build +TorontoCompiled.C349.P1
+./tools/check-constraint-audit.sh
+axioms="$(lake env lean tests/Axioms.lean && lake env lean tests/ProvisionAxioms.lean && lake env lean tests/CompanionTrust.lean && lake env lean tests/CompiledLaw.lean && lake env lean tests/AnimalRescueSource.lean)"
 printf '%s\n' "$axioms"
 if grep -Eq 'sorryAx|ofReduceBool|native_decide' <<<"$axioms"; then
   echo "A proof relies on an untrusted shortcut" >&2
   exit 1
 fi
 exact_lines="$(grep -Ec 'does not depend on any axioms|\[(propext|Quot.sound|Classical.choice)(, (propext|Quot.sound|Classical.choice))*\]' <<<"$axioms")"
-test "$exact_lines" -eq "$(grep -h '^#print axioms ' tests/Axioms.lean tests/ProvisionAxioms.lean tests/CompanionTrust.lean tests/CompiledLaw.lean | wc -l)"
+test "$exact_lines" -eq "$(grep -h '^#print axioms ' tests/Axioms.lean tests/ProvisionAxioms.lean tests/CompanionTrust.lean tests/CompiledLaw.lean tests/AnimalRescueSource.lean | wc -l)"
+python3 tools/test_rescue_mutants.py
 lake exe toronto-law audit
 lake exe toronto-law repeal-832 20260929 | grep -F 'repeal is effective: false'
 lake exe toronto-law repeal-832 20260930 | grep -F 'repeal is effective: true'
@@ -37,6 +40,10 @@ lake exe toronto-law case rabbits-guinea-pigs-retain-ten | grep -F 'Result: Toro
 lake exe toronto-law case rabbits-guinea-pigs-retain-eleven | grep -F 'Result: TorontoLaw.Finding.triggered'
 lake exe toronto-law case turfgrass-length | grep -F 'Result: TorontoLaw.Finding.triggered'
 lake exe toronto-law case construction-saturday-0900 | grep -F 'Result: TorontoLaw.Finding.notTriggered'
+rescue="$(lake exe toronto-law rescue-fork)"
+seven="$(grep -A2 -Fx 'Seven qualifying rescue cats:' <<<"$rescue")"
+grep -Fx '  Printed scope: TorontoLaw.Finding.triggered' <<<"$seven"
+grep -Fx '  Hypothetical cat reference: TorontoLaw.Finding.exceptionApplies' <<<"$seven"
 tmp="$(mktemp -d "${TMPDIR:-/tmp}/toronto-law-verify.XXXXXXXX")"
 trap 'rm -f "$tmp/Missing.out" "$tmp/Contrary.lean" "$tmp/Contrary.out"; rmdir "$tmp"' EXIT
 lookup_status=0

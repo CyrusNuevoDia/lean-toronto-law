@@ -1,7 +1,6 @@
 # What the models mean
 
-The Lean kernel checks the propositions in `TorontoLaw/Audit.lean` and
-`TorontoLaw/Rules.lean`. It does not independently establish the law or turn a
+The Lean kernel checks the propositions in the audit and model modules. It does not independently establish the law or turn a
 natural-language provision into a theorem. `data/rule-anchors.json` records the
 PDF edition date, precise section markers and the SHA-256 of each examined PDF.
 The PDFs are not in this repository. None of these three chapter IDs had recent
@@ -30,8 +29,64 @@ animals required by persons with a disability. These predicates are input
 facts, not guessed from raw dates or a claimed group affiliation. For example,
 a general affinity with a rescue group is not enough to prove that the dogs
 are kept on behalf of it. The rule requires the stay-in-scope condition to be
-established. Cats, rabbits, guinea pigs, breeding, species restrictions and
-licensing are not evaluated.
+established. This dog rule does not evaluate cats, rabbits, guinea pigs, breeding,
+species restrictions, or licensing.
+
+## 349: what if the rescue exception named the cat limit?
+
+The [six-cat limit, § 349-5B, PDF page 9][cat-cap] has a retention
+exception for certain originally kept cats. The [rescue-group provision,
+§ 349-5C, PDF page 10][rescue] names `349-4B` instead.
+[§ 349-4B, PDF page 7][other-exemption] concerns some organization
+premises and the separate prohibited-animal rule. The same number
+appears in [the 2022 by-law, page 2][animal-enactment].
+
+[The cat-cap model](../TorontoLaw/AnimalRescue.lean) asks one question:
+*does it affect the result if you give that rescue exception reach over
+§ 349-5B?* One reading gives the printed citation no effect on the cat
+cap. The other substitutes the cat-cap reference as an explicit
+hypothesis. It doesn't change the source text, settle how a court should
+read it, or model the legal effect on the separate prohibited-animal rule.
+
+From the repository root, run:
+
+```sh
+lake exe toronto-law rescue-fork
+lake build +TorontoCompiled.C349.P1 +TorontoLaw.AnimalRescue
+lake env lean tests/AnimalRescueSource.lean
+```
+
+| Supplied case, all in scope | Printed citation's scope | With hypothetical cat reference |
+| --- | --- | --- |
+| Six qualifying rescue cats, no legacy exception | Not triggered | Not triggered |
+| Seven qualifying rescue cats, no legacy exception | Triggered | Exception applies |
+| Seven cats, rescue eligibility unknown, no legacy exception | Triggered | Unknown |
+| Seven cats with an established legacy retention exception | Exception applies | Exception applies |
+
+Lean proves **exactly when an established trigger becomes an established
+exception**: the cats are in scope, there are more than six, the rescue
+qualification is established, and no legacy exception covers the excess.
+It also proves when any result differs, including uncertain results, and
+that extending the exception cannot introduce a trigger. These proofs
+quantify over all natural-number counts, not just the examples. The first
+row shows a case where neither interpretation triggers the cap. The
+second shows the smallest count where the two can give different definite
+answers. They are separate readings, not contradictory obligations in a
+single law.
+
+The source test checks the exact citation and the two targets against
+the actual published Lean text. A separate proposition spells out the
+complete-facts condition and Lean proves the decision procedure agrees
+with it. Neither check proves the model is the correct interpretation
+of the text. In particular, you supply rescue qualification and legacy
+eligibility; the model doesn't infer an applicable historical cutoff,
+decide mixed personal and rescue holdings, or determine whether someone
+may lawfully keep an animal.
+
+[cat-cap]: https://www.toronto.ca/legdocs/municode/1184_349.pdf#page=9
+[rescue]: https://www.toronto.ca/legdocs/municode/1184_349.pdf#page=10
+[other-exemption]: https://www.toronto.ca/legdocs/municode/1184_349.pdf#page=7
+[animal-enactment]: https://www.toronto.ca/legdocs/bylaws/2022/law1065.pdf#page=2
 
 ## 349: combined rabbit and guinea pig limit
 

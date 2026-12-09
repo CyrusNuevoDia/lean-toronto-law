@@ -34,3 +34,13 @@ import TorontoLaw
 #print axioms TorontoLaw.RabbitsAndGuineaPigs.noInventedReplacementPermission
 #print axioms TorontoLaw.RabbitsAndGuineaPigs.qualifyingRescueAtFive
 #print axioms TorontoLaw.RabbitsAndGuineaPigs.inconsistentRetainedCountIsUnknown
+#print axioms TorontoLaw.AnimalRescue.decisionMatchesConditions
+#print axioms TorontoLaw.AnimalRescue.establishedFlipIff
+#print axioms TorontoLaw.AnimalRescue.disagreementIff
+#print axioms TorontoLaw.AnimalRescue.hypotheticalTriggerImpliesPrintedTrigger
+#print axioms TorontoLaw.AnimalRescue.noRescueBothAgree
+#print axioms TorontoLaw.AnimalRescue.sevenRescueCatsFlips
+#print axioms TorontoLaw.AnimalRescue.sixRescueCatsDoesNotTrigger
+#print axioms TorontoLaw.AnimalRescue.sevenCatsWithUnknownRescue
+#print axioms TorontoLaw.AnimalRescue.legacyExceptionIndependent
+#print axioms TorontoLaw.AnimalRescue.jointNonTriggerExists

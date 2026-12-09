@@ -84,3 +84,13 @@ relevant audit before changing extraction or proofs:
 - Preserve [the source-rights notice](NOTICE.md) and the separate open-data
   attribution for the traffic schedule feed. Do not grant or extend a license
   for the project's code or source material without maintainer approval.
+
+## Semantic audit release bar
+
+Follow [the proof contract](docs/SEMANTIC-AUDIT.md). Record the source and
+the translation separately. For a claim of incompatible modeled rules,
+require a common applicable case, a kernel-checked no-solution claim, and
+tests that reject a nearby wrong result. A plausible reading, a present
+citation, or an evidence string cannot stand in for any of these. Keep
+counterexamples, legal uncertainty, structural defects, and coverage gaps
+in separate categories.

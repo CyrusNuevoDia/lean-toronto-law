@@ -29,6 +29,10 @@ collection method. **Closed, explained** means the evidence explains
 the difference for this snapshot, not that the City corrected its site.
 Open findings do not imply that the City was notified.
 
+None of the findings below claim a contradiction in the law. A reproduced
+source mismatch is not a semantic proof. See the
+[proof contract and adversarial checks](docs/SEMANTIC-AUDIT.md).
+
 ## TO-001: Zoning exception cites an unindexed number
 
 [By-law 333-2021 (LPAT), section 5, PDF page 2][cr347-law] prints

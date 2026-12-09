@@ -10,6 +10,18 @@ check.
 where the City's publications disagree, where a citation doesn't lead to
 the expected rule, and where the sources don't support a conclusion.
 
+## What is actually proved?
+
+**Text is data.** The body compiler preserves text and clause structure in
+Lean values. A successful build does not certify meaning, extraction
+completeness, or currency. **A source discrepancy is not a legal
+contradiction.** The audit compares pinned records, and citation candidates
+still require review. **A semantic proof is conditional.** The kernel checks
+a stated result over an explicit interpretation and facts, not whether the
+interpretation is authoritative.
+
+[Read the proof contract and run the adversarial checks](docs/SEMANTIC-AUDIT.md).
+
 ## Read a compiled rule
 
 In the [Animals chapter, page 10][animals], the section on rabbits and

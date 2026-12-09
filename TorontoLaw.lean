@@ -4,3 +4,4 @@ import TorontoLaw.Temporal
 import TorontoLaw.ProvisionCertificates
 import TorontoLaw.CompanionZoning
 import TorontoLaw.CompiledLaw
+import TorontoLaw.AnimalRescue

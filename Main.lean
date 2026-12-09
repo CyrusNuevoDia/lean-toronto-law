@@ -34,7 +34,7 @@ def notFound (message : String) : IO UInt32 := do
   pure 1
 
 def printUsage : IO UInt32 := do
-  IO.eprintln "Usage: toronto-law audit | chapter <id> | amendment <number-year> | bylaw-bound <year> | rules | cases | case <id> | repeal-832 <YYYYMMDD>"
+  IO.eprintln "Usage: toronto-law audit | chapter <id> | amendment <number-year> | bylaw-bound <year> | rules | cases | case <id> | rescue-fork | repeal-832 <YYYYMMDD>"
   pure 2
 
 def main (args : List String) : IO UInt32 := do
@@ -85,6 +85,20 @@ def main (args : List String) : IO UInt32 := do
         IO.println s!"Source: {Temporal.chapter832.url}"
         pure 0
     | none => printUsage
+  | ["rescue-fork"] =>
+    IO.println "TO-002: § 349-5C prints § 349-4B, not the six-cat cap § 349-5B."
+    IO.println "Source: https://www.toronto.ca/legdocs/municode/1184_349.pdf#page=10"
+    IO.println "Only this cat-count rule is evaluated. The second reading is hypothetical, not a correction."
+    let witness := AnimalRescue.sevenRescueCats
+    let samples := [("Six qualifying rescue cats", { witness with cats := 6 }),
+      ("Seven qualifying rescue cats", witness),
+      ("Seven cats, rescue eligibility unknown", { witness with qualifyingRescue := .unknown }),
+      ("Seven cats, established retention exception", { witness with qualifyingRescue := .no, legacyCoversExcess := .yes })]
+    for (label, facts) in samples do
+      IO.println s!"{label}:"
+      IO.println s!"  Printed scope: {reprStr (AnimalRescue.assess .printedScope facts)}"
+      IO.println s!"  Hypothetical cat reference: {reprStr (AnimalRescue.assess .hypotheticalCatReference facts)}"
+    pure 0
   | ["rules"] =>
     for r in ruleAnchors do showAnchor r
     pure 0
