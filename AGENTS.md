@@ -41,6 +41,9 @@ relevant audit before changing extraction or proofs:
   `generate-lean` command from `tools/corpus.py`,
   `tools/provision_certificates.py`, or `tools/companion.py` after reviewing
   the input change. Preserve deterministic output and stable ordering.
+- Use [the reproduction prompt and script](docs/REPRODUCE-PROMPT.md) to
+  keep raw publisher inputs outside Git. Do not bypass access restrictions,
+  commit the cache, or replace a missing source with an unofficial copy.
 - For a data refresh, capture into a non-repository scratch directory, compare
   against the pinned snapshot, and review discrepancies before promotion.
   If the original bytes are available, run the relevant `replay` command.

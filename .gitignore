@@ -13,3 +13,7 @@ scratch/
 *.pdf
 *.htm
 *.html
+
+# Publisher exports are local-only; the reproduction script uses an external workspace.
+/.source-cache/
+/publisher-exports/

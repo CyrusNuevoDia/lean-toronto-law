@@ -93,8 +93,9 @@ The [model notes](docs/MODELS.md) walk through three examples with stated
 facts and limits: a dog limit, turfgrass height and length, and construction
 noise. For source URLs, capture times, and file hashes, start with the
 [publication audit](docs/AUDIT.md), [provision audit](docs/PROVISIONS.md),
-and [companion audit](docs/COMPANION.md). Those pages explain how to
-refresh the inputs or replay the extraction with matching source bytes.
+and [companion audit](docs/COMPANION.md).
+[Reproduce the snapshot](docs/REPRODUCE-PROMPT.md) with the script and
+copyable agent prompt. The raw publisher inputs stay outside Git.
 [`AGENTS.md`](AGENTS.md) lists the checks for changes.
 
 **Read the result at the right level.** An index tells you what its publisher
@@ -111,6 +112,11 @@ this independent project. See [`NOTICE.md`](NOTICE.md) for City-source
 attribution and reuse limits. The repository contains structural metadata
 and proof inputs, not the underlying City PDFs, pages, or data export.
 
+Traffic schedule summary source: Toronto's
+[Traffic and parking by-law schedules][traffic]. Contains information
+licensed under the [Open Government Licence – Toronto][ogl]. That licence
+applies to this open-data source, not to every linked City publication.
+
 [exception]: https://www.toronto.ca/zoning/bylaw_amendments/ZBL_NewProvision_Chapter900_11.htm#900.11.10(347)
 [signed]: https://www.toronto.ca/legdocs/bylaws/2021/law0333.pdf#page=2
 [dotted]: https://www.toronto.ca/zoning/bylaw_amendments/ZBL_NewProvision_Chapter40_10.htm#40.10.20.40(1)
@@ -118,3 +124,5 @@ and proof inputs, not the underlying City PDFs, pages, or data export.
 [elan]: https://github.com/leanprover/elan
 [montreal]: https://github.com/hristovassilev/lean-montreal-law
 [canadian]: https://github.com/richardsondx/lean-canadian-law
+[traffic]: https://open.toronto.ca/dataset/traffic-and-parking-by-law-schedules
+[ogl]: https://open.toronto.ca/open-data-licence/

@@ -19,7 +19,10 @@
 
 The expanded provision and companion snapshots contain structural evidence
 (numbered anchors, publication metadata, citation tokens, and aggregates),
-not bulk extracted legal text, PDFs, or parcel records. The separately
-licensed traffic export measurements contain information licensed under the
+not bulk extracted legal text, PDFs, or parcel records.
+
+Traffic schedule summary source: City of Toronto,
+[Traffic and parking by-law schedules](https://open.toronto.ca/dataset/traffic-and-parking-by-law-schedules).
+Contains information licensed under the
 [Open Government Licence – Toronto](https://open.toronto.ca/open-data-licence/).
-That attribution is not a claim that all City documents have that licence.
+That licence applies to this open-data source, not to every linked City publication.
