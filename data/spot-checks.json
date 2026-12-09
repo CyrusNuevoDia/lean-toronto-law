@@ -1,0 +1,55 @@
+{
+  "checked_utc_date": "2026-12-09",
+  "checks": [
+    {
+      "id": "first-chapter",
+      "observation": "Document header identifies Chapter 1, General Provisions.",
+      "pdf_page": 1,
+      "sha256": "ddcf4a56d6f27637d1fb94173f112161e25b6719b41e5f80667c7540d077db03",
+      "url": "https://www.toronto.ca/legdocs/municode/1184_001.pdf"
+    },
+    {
+      "id": "nonstandard-filename",
+      "observation": "Document header identifies Chapter 23, Civic Theatres.",
+      "pdf_page": 1,
+      "sha256": "7ea3aaff55f55d3a816f7e3ffee9d1fc78d68045f1dd57789c845551951a0b63",
+      "url": "https://www.toronto.ca/legdocs/municode/toronto-code-023.pdf"
+    },
+    {
+      "id": "clerk-only-chapter-link",
+      "observation": "Document header identifies Chapter 219, Records, Corporate (Local Boards).",
+      "pdf_page": 1,
+      "sha256": "a1dd970718f74a48410ce2b03dd51fc8f444e6424a57106db2def4b72f0b1884",
+      "url": "https://www.toronto.ca/legdocs/municode/1184_219.pdf"
+    },
+    {
+      "id": "reserved-chapter",
+      "observation": "Chapter PDF says Reserved; notes repeal by 507-2026 effective September 30, 2026.",
+      "pdf_page": 1,
+      "sha256": "3bb9e2fe3dc32a9d3c76737d5ed260ec4932e3c8a1dadfa1bd0e0dacefeecf6c",
+      "url": "https://www.toronto.ca/legdocs/municode/1184_832.pdf"
+    },
+    {
+      "id": "last-chapter",
+      "observation": "Document header identifies Chapter 950, Traffic and Parking.",
+      "pdf_page": 1,
+      "sha256": "cd6846ece4f282404c6ec3e6e7771411ce698c3c6228e702d8c1460434be5bd0",
+      "url": "https://www.toronto.ca/legdocs/municode/1184_950.pdf"
+    },
+    {
+      "id": "chapter-611-enactment",
+      "observation": "By-law 1513-2025 enacts Chapter 611. Section 2 names May 1, 2027 as the coming-into-force date.",
+      "pdf_page": 1,
+      "sha256": "2e18951c1284903ca1f38c98523815b160ba0bdc068a71ffb08615ed559a32f3",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1513.pdf"
+    },
+    {
+      "id": "chapter-832-repeal",
+      "observation": "By-law 507-2026 section 2 repeals Chapter 832 and section 3 names September 30, 2026 as the effective date.",
+      "pdf_page": 2,
+      "sha256": "89adb4b4867b295e9a89eec7e8ce848408b32802e3e677a11eb5590914adca5a",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0507.pdf"
+    }
+  ],
+  "scope": "Manual primary-source reconciliation; observations are not compiled propositions or complete legislative histories."
+}

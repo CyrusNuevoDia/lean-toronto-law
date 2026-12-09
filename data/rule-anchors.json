@@ -1,0 +1,45 @@
+[
+  {
+    "chapter": 349,
+    "edition_date": "2026-09-01",
+    "id": "dogs-cap",
+    "pdf_page": 9,
+    "pdf_sha256": "cd0e0ef37e88d020ff2a616d2aa271febf0962613df0c0c0ce1c4d20cf1544ca",
+    "sections": [
+      "349-5A",
+      "349-5C",
+      "349-5D"
+    ],
+    "title": "Dwelling-unit dog-count limit",
+    "url": "https://www.toronto.ca/legdocs/municode/1184_349.pdf"
+  },
+  {
+    "chapter": 489,
+    "edition_date": "2021-10-04",
+    "id": "turfgrass-cut",
+    "pdf_page": 2,
+    "pdf_sha256": "1fb37b2d4b0ac9c8c358ceac6d8398b2f3924f9269fa2ed0b993e005fa1392f0",
+    "sections": [
+      "489-1",
+      "489-2A",
+      "489-4"
+    ],
+    "title": "Private-land turfgrass cutting threshold",
+    "url": "https://www.toronto.ca/legdocs/municode/1184_489.pdf"
+  },
+  {
+    "chapter": 591,
+    "edition_date": "2024-11-14",
+    "id": "construction-noise",
+    "pdf_page": 6,
+    "pdf_sha256": "1a469ff858c82fabb395cb77039dcbf6d9cdbf98101bb6a6ce3ff1a4c0c11600",
+    "sections": [
+      "591-2.3A",
+      "591-2.3B",
+      "591-3.1",
+      "591-3.2"
+    ],
+    "title": "Audible construction noise hours",
+    "url": "https://www.toronto.ca/legdocs/municode/1184_591.pdf"
+  }
+]

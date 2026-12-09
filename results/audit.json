@@ -1,0 +1,362 @@
+{
+  "bylaw_search_years": 29,
+  "captured_at": "2026-12-09T06:43:58+00:00",
+  "clerk_vs_public": {
+    "different": [
+      {
+        "fields": [
+          "amendments"
+        ],
+        "id": 95
+      },
+      {
+        "fields": [
+          "url"
+        ],
+        "id": 219
+      },
+      {
+        "fields": [
+          "amendments"
+        ],
+        "id": 546
+      },
+      {
+        "fields": [
+          "amendments"
+        ],
+        "id": 629
+      },
+      {
+        "fields": [
+          "amendments"
+        ],
+        "id": 632
+      },
+      {
+        "fields": [
+          "amendments"
+        ],
+        "id": 662
+      },
+      {
+        "fields": [
+          "amendments"
+        ],
+        "id": 758
+      },
+      {
+        "fields": [
+          "reserved",
+          "title"
+        ],
+        "id": 832
+      },
+      {
+        "fields": [
+          "amendments"
+        ],
+        "id": 841
+      },
+      {
+        "fields": [
+          "amendments"
+        ],
+        "id": 903
+      },
+      {
+        "fields": [
+          "amendments"
+        ],
+        "id": 925
+      },
+      {
+        "fields": [
+          "amendments"
+        ],
+        "id": 950
+      }
+    ],
+    "only_left": [],
+    "only_right": []
+  },
+  "counts": {
+    "clerk": {
+      "amendment_edges": 83,
+      "chapters": 129,
+      "decorative_anchors": 0,
+      "distinct_amendment_ids": 63,
+      "implicit_rows": 2,
+      "parts": {
+        "1": 41,
+        "2": 79,
+        "3": 9
+      },
+      "reserved": 9,
+      "unlinked_chapters": [
+        611
+      ]
+    },
+    "public": {
+      "amendment_edges": 97,
+      "chapters": 129,
+      "decorative_anchors": 13,
+      "distinct_amendment_ids": 83,
+      "implicit_rows": 0,
+      "parts": {
+        "1": 41,
+        "2": 79,
+        "3": 9
+      },
+      "reserved": 8,
+      "unlinked_chapters": [
+        219,
+        611
+      ]
+    }
+  },
+  "flagged_amendment_links": [
+    {
+      "chapter": 95,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "32-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0032.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 903,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "39-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0039.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 925,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "50-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0050.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "13-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0013.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "14-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0014.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "16-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0016.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "19-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0019.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "21-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0021.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "22-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0022.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "24-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0024.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "25-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0025.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "26-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0026.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "38-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0038.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "45-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0045.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "46-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0046.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "47-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0047.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "48-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0048.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "49-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0049.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "51-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0051.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "52-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0052.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "53-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0053.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "54-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0054.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "55-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0055.pdf",
+      "view": "public"
+    },
+    {
+      "chapter": 950,
+      "flags": [
+        "label_year_after_capture",
+        "year_not_in_search_form"
+      ],
+      "id": "56-2027",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0056.pdf",
+      "view": "public"
+    }
+  ],
+  "interpretation": "Index inconsistencies, not a decision about in-force law or URL availability.",
+  "modeled_rules": 3
+}

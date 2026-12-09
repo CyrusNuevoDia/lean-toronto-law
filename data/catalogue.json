@@ -1,0 +1,3226 @@
+{
+  "bylaw_search": {
+    "bytes": 14873,
+    "sha256": "22e7296efadafe526343fea9f08a3fcd7ad40632e7ad1331c5e247ecdc7dab88",
+    "url": "https://www.toronto.ca/legdocs/bylaws/lawlists.htm",
+    "years": [
+      {
+        "max": 976,
+        "year": 1998
+      },
+      {
+        "max": 903,
+        "year": 1999
+      },
+      {
+        "max": 971,
+        "year": 2000
+      },
+      {
+        "max": 1128,
+        "year": 2001
+      },
+      {
+        "max": 1100,
+        "year": 2002
+      },
+      {
+        "max": 1021,
+        "year": 2003
+      },
+      {
+        "max": 1146,
+        "year": 2004
+      },
+      {
+        "max": 1092,
+        "year": 2005
+      },
+      {
+        "max": 1103,
+        "year": 2006
+      },
+      {
+        "max": 1428,
+        "year": 2007
+      },
+      {
+        "max": 1333,
+        "year": 2008
+      },
+      {
+        "max": 1269,
+        "year": 2009
+      },
+      {
+        "max": 1194,
+        "year": 2010
+      },
+      {
+        "max": 1434,
+        "year": 2011
+      },
+      {
+        "max": 1657,
+        "year": 2012
+      },
+      {
+        "max": 1732,
+        "year": 2013
+      },
+      {
+        "max": 1083,
+        "year": 2014
+      },
+      {
+        "max": 1367,
+        "year": 2015
+      },
+      {
+        "max": 1291,
+        "year": 2016
+      },
+      {
+        "max": 1483,
+        "year": 2017
+      },
+      {
+        "max": 1353,
+        "year": 2018
+      },
+      {
+        "max": 1804,
+        "year": 2019
+      },
+      {
+        "max": 1192,
+        "year": 2020
+      },
+      {
+        "max": 1110,
+        "year": 2021
+      },
+      {
+        "max": 1295,
+        "year": 2022
+      },
+      {
+        "max": 1341,
+        "year": 2023
+      },
+      {
+        "max": 1445,
+        "year": 2024
+      },
+      {
+        "max": 1598,
+        "year": 2025
+      },
+      {
+        "max": 1299,
+        "year": 2026
+      }
+    ]
+  },
+  "captured_at": "2026-12-09T06:43:58+00:00",
+  "clerk": {
+    "bytes": 59838,
+    "chapters": [
+      {
+        "amendments": [],
+        "id": 1,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "General Provisions",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_001.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 3,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Accountability Officers",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_003.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 4,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Adjustment, Committee of",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_004.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 9,
+        "part": 1,
+        "reserved": true,
+        "schedule_amendments_through": null,
+        "title": "Reserved",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_009.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 12,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Balmy Beach Park Board of Management",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_012.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 19,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Business Improvement Areas",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_019.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 23,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Civic Theatres",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-023.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 27,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Council Procedures",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_027.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 30,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Debenture and Other Borrowing",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_030.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 39,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Defence and Indemnification",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_039.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 53,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Elections",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_053.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 59,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Emergency Management",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_059.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 63,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Exhibition Place, Governance",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_063.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 67,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Fair Wage",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_067.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 71,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Financial Control",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_071.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 79,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Fire Services",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_079.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 95,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Health, Board of",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_095.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 103,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Heritage",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_103.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 112,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Investment Board",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-112.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 137,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Library Board",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_137.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 140,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Lobbying",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_140.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 142,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Local Appeal Body",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-142.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 146,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Long-Term Care Committee of Management",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-146.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 150,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Municipal Law Enforcement Officers",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_150.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 162,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Notice, Public",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_162.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 169,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Officials, City",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_169.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 179,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Parking Authority",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_179.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 190,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Polling and Notification",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_190.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 192,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Public Service",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-192.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 195,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Procurement",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_195.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 213,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Real Property",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_213.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 215,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "CreateTO",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-215.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 217,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Records, Corporate (City)",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_217.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 219,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Records, Corporate (Local Boards)",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_219.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 223,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Remuneration for Council Members",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_223.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 227,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Reserves and Reserve Funds",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_227.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 231,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Revision, Committee of",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_231.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 237,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Seal, City",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_237.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 257,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Signing Authority",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_257.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 279,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Toronto Transit Commission",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_279.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 329,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Zoo, Toronto",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_329.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 349,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Animals",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_349.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 354,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Apartment Buildings",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-354.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 363,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Building Construction and Demolition",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_363.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 367,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Building Emissions Performance",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-367.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 387,
+        "part": 2,
+        "reserved": true,
+        "schedule_amendments_through": null,
+        "title": "Reserved",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_387.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 395,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Clothing Drop Boxes",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_395.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 397,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Community Safety Zones",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_397.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 415,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Development of Land",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_415.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 417,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Dust",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-417.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 423,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Environmental Reporting and Disclosure",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_423.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 433,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "False Alarms",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_433.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1105-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1105.pdf"
+          },
+          {
+            "id": "353-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0353.pdf"
+          },
+          {
+            "id": "508-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0508.pdf"
+          },
+          {
+            "id": "1065-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1065.pdf"
+          },
+          {
+            "id": "1225-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1225.pdf"
+          }
+        ],
+        "id": 441,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Fees and Charges",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_441.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1389-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law1389.pdf"
+          },
+          {
+            "id": "703-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0703.pdf"
+          },
+          {
+            "id": "1258-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1258.pdf"
+          }
+        ],
+        "id": 442,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Fees and Charges, Administration of",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_442.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 443,
+        "part": 2,
+        "reserved": true,
+        "schedule_amendments_through": null,
+        "title": "Reserved",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_443.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 447,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Fences",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_447.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 455,
+        "part": 2,
+        "reserved": true,
+        "schedule_amendments_through": null,
+        "title": "Reserved",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_455.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 459,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Filming",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_459.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 463,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Firearms",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_463.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 466,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Fireworks",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_466.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 470,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Fire Safety Boxes",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_470.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 480,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Garage Sales",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_480.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 485,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Graffiti",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_485.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 489,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Turfgrass and Prohibited Plants",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_489.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 492,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Green Roofs",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_492.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 497,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Indoor Temperature Standards",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_497.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 510,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Holiday Shopping",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_510.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 513,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Housing Programs",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-513.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 517,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Idling of Vehicles and Boats",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_517.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 519,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Infill Construction, Public Notice",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-519.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 520,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Inspection Notices, Posting of",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-520.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1105-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1105.pdf"
+          },
+          {
+            "id": "1108-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1108.pdf"
+          },
+          {
+            "id": "1314-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1314.pdf"
+          },
+          {
+            "id": "246-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0246.pdf"
+          },
+          {
+            "id": "507-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0507.pdf"
+          },
+          {
+            "id": "508-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0508.pdf"
+          }
+        ],
+        "id": 545,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Licensing",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_545.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "332-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0332.pdf"
+          },
+          {
+            "id": "1150-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1150.pdf"
+          }
+        ],
+        "id": 546,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Licensing of Vehicles-For-Hire",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-546.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 547,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Licensing and Registration of Short-term Rentals",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-547.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 548,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Littering and Dumping",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_548.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 553,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Lottery Licensing",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_553.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 565,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Marijuana Grow Operations",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_565.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 575,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Multi-Tenant Houses",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-575.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 591,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Noise",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_591.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 598,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Numbering of Properties",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_598.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 604,
+        "part": 2,
+        "reserved": true,
+        "schedule_amendments_through": null,
+        "title": "Reserved",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_604.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "678-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law0678.pdf"
+          },
+          {
+            "id": "575-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0575.pdf"
+          },
+          {
+            "id": "1482-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1482.pdf"
+          },
+          {
+            "id": "402-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0402.pdf"
+          },
+          {
+            "id": "1150-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1150.pdf"
+          }
+        ],
+        "id": 608,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Parks",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_608.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "187-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0187.pdf"
+          },
+          {
+            "id": "480-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0480.pdf"
+          },
+          {
+            "id": "1074-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1074.pdf"
+          },
+          {
+            "id": "1381-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1381.pdf"
+          },
+          {
+            "id": "1395-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1395.pdf"
+          },
+          {
+            "id": "1484-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1484.pdf"
+          },
+          {
+            "id": "1120-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1120.pdf"
+          }
+        ],
+        "id": 610,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Penalties, Administration of",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-610.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1513-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1513.pdf"
+          }
+        ],
+        "id": 611,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Pest Management on Private Property",
+        "url": null
+      },
+      {
+        "amendments": [],
+        "id": 612,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Pesticides, Use of",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_612.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 623,
+        "part": 2,
+        "reserved": true,
+        "schedule_amendments_through": null,
+        "title": "Reserved",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_623.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1346-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1346.pdf"
+          },
+          {
+            "id": "1512-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1512.pdf"
+          },
+          {
+            "id": "67-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0067.pdf"
+          }
+        ],
+        "id": 629,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Property Standards",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_629.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1346-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1346.pdf"
+          },
+          {
+            "id": "402-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0402.pdf"
+          }
+        ],
+        "id": 632,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Property, Vacant or Hazardous",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_632.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 636,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Public Squares",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_636.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 658,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Ravine and Natural Feature Protection",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_658.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 659,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Refrigerators and Other Appliances, Abandoned",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_659.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 662,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Licensing of Rental Renovations",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-662.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 667,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Residential Rental Property Demolition and Conversion Control",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_667.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 669,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Climate Change Goals and Governance",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-669.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 681,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Sewers",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_681.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 693,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Signs, Election and Temporary",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_693.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "224-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0224.pdf"
+          },
+          {
+            "id": "330-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0330.pdf"
+          },
+          {
+            "id": "1515-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1515.pdf"
+          },
+          {
+            "id": "1516-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1516.pdf"
+          },
+          {
+            "id": "1517-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1517.pdf"
+          },
+          {
+            "id": "704-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0704.pdf"
+          },
+          {
+            "id": "1211-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1211.pdf"
+          }
+        ],
+        "id": 694,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Signs, General",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_694.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 702,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Single-Use and Takeaway Items",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-702.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 709,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Smoking",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_709.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 719,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Snow and Ice Removal",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_719.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 738,
+        "part": 2,
+        "reserved": true,
+        "schedule_amendments_through": null,
+        "title": "Reserved",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_738.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "675-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law0675.pdf"
+          },
+          {
+            "id": "253-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0253.pdf"
+          },
+          {
+            "id": "352-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0352.pdf"
+          },
+          {
+            "id": "353-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0353.pdf"
+          },
+          {
+            "id": "1072-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1072.pdf"
+          }
+        ],
+        "id": 740,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Street Vending",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-740.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 742,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Sidewalk Cafes, Parklets and Marketing Displays",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-742.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "349-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0349.pdf"
+          },
+          {
+            "id": "353-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0353.pdf"
+          },
+          {
+            "id": "372-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0372.pdf"
+          },
+          {
+            "id": "402-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0402.pdf"
+          },
+          {
+            "id": "1150-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1150.pdf"
+          }
+        ],
+        "id": 743,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Streets and Sidewalks, Use of",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_743.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1259-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law1259.pdf"
+          },
+          {
+            "id": "207-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0207.pdf"
+          },
+          {
+            "id": "1150-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1150.pdf"
+          }
+        ],
+        "id": 758,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Taxation, Municipal Accommodation Tax",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-758.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1250-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law1250.pdf"
+          },
+          {
+            "id": "132-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0132.pdf"
+          },
+          {
+            "id": "207-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0207.pdf"
+          },
+          {
+            "id": "1150-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1150.pdf"
+          }
+        ],
+        "id": 760,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Taxation, Municipal Land Transfer Tax",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_760.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 765,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Taxation, Personal Vehicle Tax",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_765.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "982-2023",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2023/law0982.pdf"
+          },
+          {
+            "id": "1263-2023",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2023/law1263.pdf"
+          },
+          {
+            "id": "819-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law0819.pdf"
+          },
+          {
+            "id": "1251-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law1251.pdf"
+          },
+          {
+            "id": "104-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0104.pdf"
+          },
+          {
+            "id": "107-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0107.pdf"
+          },
+          {
+            "id": "186-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0186.pdf"
+          },
+          {
+            "id": "199-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0199.pdf"
+          },
+          {
+            "id": "745-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0745.pdf"
+          },
+          {
+            "id": "131-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0131.pdf"
+          }
+        ],
+        "id": 767,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Taxation, Property Tax",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_767.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 771,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Taxation, Third Party Sign Tax",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_771.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "979-2023",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2023/law0979.pdf"
+          },
+          {
+            "id": "262-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law0262.pdf"
+          },
+          {
+            "id": "819-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law0819.pdf"
+          },
+          {
+            "id": "1065-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law1065.pdf"
+          }
+        ],
+        "id": 778,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Taxation, Vacant Home Tax",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-778.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 789,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Telecommunications Equipment",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_789.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 797,
+        "part": 2,
+        "reserved": true,
+        "schedule_amendments_through": null,
+        "title": "Reserved",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_797.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 813,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Trees",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_813.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 832,
+        "part": 2,
+        "reserved": true,
+        "schedule_amendments_through": null,
+        "title": "Reserved",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_832.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 835,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Vital Services, Discontinuance of",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_835.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "261-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law0261.pdf"
+          },
+          {
+            "id": "1526-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1526.pdf"
+          }
+        ],
+        "id": 841,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Waste Collection, Commercial Properties",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_841.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1526-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1526.pdf"
+          },
+          {
+            "id": "131-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0131.pdf"
+          }
+        ],
+        "id": 844,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Waste Collection, Residential Properties",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_844.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 846,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Waste Management Facility",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_846.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1263-2023",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2023/law1263.pdf"
+          },
+          {
+            "id": "1265-2023",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2023/law1265.pdf"
+          },
+          {
+            "id": "1389-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law1389.pdf"
+          },
+          {
+            "id": "104-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0104.pdf"
+          },
+          {
+            "id": "107-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0107.pdf"
+          },
+          {
+            "id": "1471-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1471.pdf"
+          },
+          {
+            "id": "131-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0131.pdf"
+          }
+        ],
+        "id": 849,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Water and Sewage Services and Utility Bill",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_849.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 851,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Water Supply",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_851.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 880,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Fire Routes",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_880.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 886,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Footpaths, Pedestrian Ways, Bicycle Paths, Bicycle Lanes and Cycle Tracks",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_886.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 903,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Parking for Persons with Disabilities",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_903.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 910,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Parking Machines, Parking Meters and Mobile Only Zones",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_910.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 915,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Parking on Private or Municipal Property",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_915.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 918,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Parking on Residential Front Yards and Boulevards",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_918.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 925,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Permit Parking",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_925.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 937,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Temporary Closing of Highways",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_937.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 950,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": "2026-06-25",
+        "title": "Traffic and Parking",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_950.pdf"
+      }
+    ],
+    "discarded_decorative_anchors": 0,
+    "implicit_rows": 2,
+    "sha256": "44314a095de2c75790453161995150dde63ffe1287146c6455f4879dc5a63e7a",
+    "url": "https://www.toronto.ca/legdocs/bylaws/lawmcode.htm"
+  },
+  "public": {
+    "bytes": 91051,
+    "chapters": [
+      {
+        "amendments": [],
+        "id": 1,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "General Provisions",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_001.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 3,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Accountability Officers",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_003.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 4,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Adjustment, Committee of",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_004.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 9,
+        "part": 1,
+        "reserved": true,
+        "schedule_amendments_through": null,
+        "title": "Reserved",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_009.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 12,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Balmy Beach Park Board of Management",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_012.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 19,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Business Improvement Areas",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_019.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 23,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Civic Theatres",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-023.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 27,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Council Procedures",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_027.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 30,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Debenture and Other Borrowing",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_030.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 39,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Defence and Indemnification",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_039.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 53,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Elections",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_053.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 59,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Emergency Management",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_059.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 63,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Exhibition Place, Governance",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_063.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 67,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Fair Wage",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_067.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 71,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Financial Control",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_071.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 79,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Fire Services",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_079.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "32-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0032.pdf"
+          }
+        ],
+        "id": 95,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Health, Board of",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_095.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 103,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Heritage",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_103.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 112,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Investment Board",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-112.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 137,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Library Board",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_137.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 140,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Lobbying",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_140.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 142,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Local Appeal Body",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-142.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 146,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Long-Term Care Committee of Management",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-146.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 150,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Municipal Law Enforcement Officers",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_150.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 162,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Notice, Public",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_162.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 169,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Officials, City",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_169.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 179,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Parking Authority",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_179.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 190,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Polling and Notification",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_190.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 192,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Public Service",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-192.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 195,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Procurement",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_195.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 213,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Real Property",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_213.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 215,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "CreateTO",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-215.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 217,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Records, Corporate (City)",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_217.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 219,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Records, Corporate (Local Boards)",
+        "url": null
+      },
+      {
+        "amendments": [],
+        "id": 223,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Remuneration for Council Members",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_223.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 227,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Reserves and Reserve Funds",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_227.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 231,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Revision, Committee of",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_231.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 237,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Seal, City",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_237.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 257,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Signing Authority",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_257.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 279,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Toronto Transit Commission",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_279.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 329,
+        "part": 1,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Zoo, Toronto",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_329.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 349,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Animals",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_349.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 354,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Apartment Buildings",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-354.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 363,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Building Construction and Demolition",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_363.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 367,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Building Emissions Performance",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-367.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 387,
+        "part": 2,
+        "reserved": true,
+        "schedule_amendments_through": null,
+        "title": "Reserved",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_387.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 395,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Clothing Drop Boxes",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_395.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 397,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Community Safety Zones",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_397.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 415,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Development of Land",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_415.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 417,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Dust",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-417.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 423,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Environmental Reporting and Disclosure",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_423.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 433,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "False Alarms",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_433.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1105-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1105.pdf"
+          },
+          {
+            "id": "353-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0353.pdf"
+          },
+          {
+            "id": "508-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0508.pdf"
+          },
+          {
+            "id": "1065-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1065.pdf"
+          },
+          {
+            "id": "1225-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1225.pdf"
+          }
+        ],
+        "id": 441,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Fees and Charges",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_441.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1389-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law1389.pdf"
+          },
+          {
+            "id": "703-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0703.pdf"
+          },
+          {
+            "id": "1258-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1258.pdf"
+          }
+        ],
+        "id": 442,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Fees and Charges, Administration of",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_442.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 443,
+        "part": 2,
+        "reserved": true,
+        "schedule_amendments_through": null,
+        "title": "Reserved",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_443.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 447,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Fences",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_447.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 455,
+        "part": 2,
+        "reserved": true,
+        "schedule_amendments_through": null,
+        "title": "Reserved",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_455.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 459,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Filming",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_459.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 463,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Firearms",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_463.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 466,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Fireworks",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_466.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 470,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Fire Safety Boxes",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_470.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 480,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Garage Sales",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_480.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 485,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Graffiti",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_485.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 489,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Turfgrass and Prohibited Plants",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_489.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 492,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Green Roofs",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_492.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 497,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Indoor Temperature Standards",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_497.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 510,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Holiday Shopping",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_510.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 513,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Housing Programs",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-513.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 517,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Idling of Vehicles and Boats",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_517.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 519,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Infill Construction, Public Notice",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-519.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 520,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Inspection Notices, Posting of",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-520.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1105-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1105.pdf"
+          },
+          {
+            "id": "1108-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1108.pdf"
+          },
+          {
+            "id": "1314-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1314.pdf"
+          },
+          {
+            "id": "246-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0246.pdf"
+          },
+          {
+            "id": "507-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0507.pdf"
+          },
+          {
+            "id": "508-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0508.pdf"
+          }
+        ],
+        "id": 545,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Licensing",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_545.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 546,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Licensing of Vehicles-For-Hire",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-546.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 547,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Licensing and Registration of Short-term Rentals",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-547.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 548,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Littering and Dumping",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_548.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 553,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Lottery Licensing",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_553.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 565,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Marijuana Grow Operations",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_565.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 575,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Multi-Tenant Houses",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-575.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 591,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Noise",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_591.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 598,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Numbering of Properties",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_598.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 604,
+        "part": 2,
+        "reserved": true,
+        "schedule_amendments_through": null,
+        "title": "Reserved",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_604.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "678-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law0678.pdf"
+          },
+          {
+            "id": "575-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0575.pdf"
+          },
+          {
+            "id": "1482-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1482.pdf"
+          },
+          {
+            "id": "402-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0402.pdf"
+          },
+          {
+            "id": "1150-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1150.pdf"
+          }
+        ],
+        "id": 608,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Parks",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_608.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "187-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0187.pdf"
+          },
+          {
+            "id": "480-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0480.pdf"
+          },
+          {
+            "id": "1074-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1074.pdf"
+          },
+          {
+            "id": "1381-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1381.pdf"
+          },
+          {
+            "id": "1395-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1395.pdf"
+          },
+          {
+            "id": "1484-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1484.pdf"
+          },
+          {
+            "id": "1120-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1120.pdf"
+          }
+        ],
+        "id": 610,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Penalties, Administration of",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-610.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1513-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1513.pdf"
+          }
+        ],
+        "id": 611,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Pest Management on Private Property",
+        "url": null
+      },
+      {
+        "amendments": [],
+        "id": 612,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Pesticides, Use of",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_612.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 623,
+        "part": 2,
+        "reserved": true,
+        "schedule_amendments_through": null,
+        "title": "Reserved",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_623.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1512-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1512.pdf"
+          }
+        ],
+        "id": 629,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Property Standards",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_629.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 632,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Property, Vacant or Hazardous",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_632.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 636,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Public Squares",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_636.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 658,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Ravine and Natural Feature Protection",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_658.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 659,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Refrigerators and Other Appliances, Abandoned",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_659.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "53-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0053.pdf"
+          }
+        ],
+        "id": 662,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Licensing of Rental Renovations",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-662.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 667,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Residential Rental Property Demolition and Conversion Control",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_667.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 669,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Climate Change Goals and Governance",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-669.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 681,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Sewers",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_681.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 693,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Signs, Election and Temporary",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_693.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "224-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0224.pdf"
+          },
+          {
+            "id": "330-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0330.pdf"
+          },
+          {
+            "id": "1515-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1515.pdf"
+          },
+          {
+            "id": "1516-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1516.pdf"
+          },
+          {
+            "id": "1517-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1517.pdf"
+          },
+          {
+            "id": "704-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0704.pdf"
+          },
+          {
+            "id": "1211-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1211.pdf"
+          }
+        ],
+        "id": 694,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Signs, General",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_694.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 702,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Single-Use and Takeaway Items",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-702.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 709,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Smoking",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_709.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 719,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Snow and Ice Removal",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_719.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 738,
+        "part": 2,
+        "reserved": true,
+        "schedule_amendments_through": null,
+        "title": "Reserved",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_738.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "675-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law0675.pdf"
+          },
+          {
+            "id": "253-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0253.pdf"
+          },
+          {
+            "id": "352-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0352.pdf"
+          },
+          {
+            "id": "353-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0353.pdf"
+          },
+          {
+            "id": "1072-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1072.pdf"
+          }
+        ],
+        "id": 740,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Street Vending",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-740.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 742,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Sidewalk Cafes, Parklets and Marketing Displays",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-742.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "349-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0349.pdf"
+          },
+          {
+            "id": "353-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0353.pdf"
+          },
+          {
+            "id": "372-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0372.pdf"
+          },
+          {
+            "id": "402-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0402.pdf"
+          },
+          {
+            "id": "1150-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1150.pdf"
+          }
+        ],
+        "id": 743,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Streets and Sidewalks, Use of",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_743.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 758,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Taxation, Municipal Accommodation Tax",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-758.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1250-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law1250.pdf"
+          },
+          {
+            "id": "132-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0132.pdf"
+          },
+          {
+            "id": "207-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0207.pdf"
+          },
+          {
+            "id": "1150-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law1150.pdf"
+          }
+        ],
+        "id": 760,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Taxation, Municipal Land Transfer Tax",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_760.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 765,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Taxation, Personal Vehicle Tax",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_765.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "982-2023",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2023/law0982.pdf"
+          },
+          {
+            "id": "1263-2023",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2023/law1263.pdf"
+          },
+          {
+            "id": "819-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law0819.pdf"
+          },
+          {
+            "id": "1251-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law1251.pdf"
+          },
+          {
+            "id": "104-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0104.pdf"
+          },
+          {
+            "id": "107-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0107.pdf"
+          },
+          {
+            "id": "186-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0186.pdf"
+          },
+          {
+            "id": "199-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0199.pdf"
+          },
+          {
+            "id": "745-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0745.pdf"
+          },
+          {
+            "id": "131-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0131.pdf"
+          }
+        ],
+        "id": 767,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Taxation, Property Tax",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_767.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 771,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Taxation, Third Party Sign Tax",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_771.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "979-2023",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2023/law0979.pdf"
+          },
+          {
+            "id": "262-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law0262.pdf"
+          },
+          {
+            "id": "819-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law0819.pdf"
+          },
+          {
+            "id": "1065-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law1065.pdf"
+          }
+        ],
+        "id": 778,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Taxation, Vacant Home Tax",
+        "url": "https://www.toronto.ca/legdocs/municode/toronto-code-778.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 789,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Telecommunications Equipment",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_789.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 797,
+        "part": 2,
+        "reserved": true,
+        "schedule_amendments_through": null,
+        "title": "Reserved",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_797.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 813,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Trees",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_813.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 832,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Videotape Stores, Licensing",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_832.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 835,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Vital Services, Discontinuance of",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_835.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 841,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Waste Collection, Commercial Properties",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_841.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1526-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1526.pdf"
+          },
+          {
+            "id": "131-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0131.pdf"
+          }
+        ],
+        "id": 844,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Waste Collection, Residential Properties",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_844.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 846,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Waste Management Facility",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_846.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "1263-2023",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2023/law1263.pdf"
+          },
+          {
+            "id": "1265-2023",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2023/law1265.pdf"
+          },
+          {
+            "id": "1389-2024",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2024/law1389.pdf"
+          },
+          {
+            "id": "104-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0104.pdf"
+          },
+          {
+            "id": "107-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law0107.pdf"
+          },
+          {
+            "id": "1471-2025",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1471.pdf"
+          },
+          {
+            "id": "131-2026",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0131.pdf"
+          }
+        ],
+        "id": 849,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Water and Sewage Services and Utility Bill",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_849.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 851,
+        "part": 2,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Water Supply",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_851.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 880,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Fire Routes",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_880.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 886,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Footpaths, Pedestrian Ways, Bicycle Paths, Bicycle Lanes and Cycle Tracks",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_886.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "39-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0039.pdf"
+          }
+        ],
+        "id": 903,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Parking for Persons with Disabilities",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_903.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 910,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Parking Machines, Parking Meters and Mobile Only Zones",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_910.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 915,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Parking on Private or Municipal Property",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_915.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 918,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Parking on Residential Front Yards and Boulevards",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_918.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "50-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0050.pdf"
+          }
+        ],
+        "id": 925,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Permit Parking",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_925.pdf"
+      },
+      {
+        "amendments": [],
+        "id": 937,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": null,
+        "title": "Temporary Closing of Highways",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_937.pdf"
+      },
+      {
+        "amendments": [
+          {
+            "id": "13-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0013.pdf"
+          },
+          {
+            "id": "14-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0014.pdf"
+          },
+          {
+            "id": "16-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0016.pdf"
+          },
+          {
+            "id": "19-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0019.pdf"
+          },
+          {
+            "id": "21-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0021.pdf"
+          },
+          {
+            "id": "22-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0022.pdf"
+          },
+          {
+            "id": "24-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0024.pdf"
+          },
+          {
+            "id": "25-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0025.pdf"
+          },
+          {
+            "id": "26-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0026.pdf"
+          },
+          {
+            "id": "38-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0038.pdf"
+          },
+          {
+            "id": "45-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0045.pdf"
+          },
+          {
+            "id": "46-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0046.pdf"
+          },
+          {
+            "id": "47-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0047.pdf"
+          },
+          {
+            "id": "48-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0048.pdf"
+          },
+          {
+            "id": "49-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0049.pdf"
+          },
+          {
+            "id": "51-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0051.pdf"
+          },
+          {
+            "id": "52-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0052.pdf"
+          },
+          {
+            "id": "53-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0053.pdf"
+          },
+          {
+            "id": "54-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0054.pdf"
+          },
+          {
+            "id": "55-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0055.pdf"
+          },
+          {
+            "id": "56-2027",
+            "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0056.pdf"
+          }
+        ],
+        "id": 950,
+        "part": 3,
+        "reserved": false,
+        "schedule_amendments_through": "2026-06-25",
+        "title": "Traffic and Parking",
+        "url": "https://www.toronto.ca/legdocs/municode/1184_950.pdf"
+      }
+    ],
+    "discarded_decorative_anchors": 13,
+    "implicit_rows": 0,
+    "sha256": "de673dd3a3203490b85336d9d23eda66af11dbd3e25c80a24eb75fb97342d20c",
+    "url": "https://www.toronto.ca/city-government/by-laws-municipal-code/municipal-code/"
+  },
+  "schema_version": 1
+}
