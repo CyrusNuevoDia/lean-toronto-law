@@ -33,6 +33,25 @@ are kept on behalf of it. The rule requires the stay-in-scope condition to be
 established. Cats, rabbits, guinea pigs, breeding, species restrictions and
 licensing are not evaluated.
 
+## 349: combined rabbit and guinea pig limit
+
+[§ 349-5C, E, F(1), and F(2), PDF page 10](https://www.toronto.ca/legdocs/municode/1184_349.pdf#page=10)
+supply the rescue-group exception, combined general cap of four, and
+two alternatives for retaining original animals. The cutoff for lawful
+keeping is December 1, 2022. A keeper originally above the general cap
+can retain qualifying original animals; a keeper originally at ten or
+more is limited to ten of those animals. Neither part creates slots
+for replacements.
+
+The model takes the combined rabbit and guinea pig counts, whether
+the rescue exception covers this combination, and, if established,
+the lawful cutoff count and the number of qualifying originals still
+kept. It does not infer past ownership from a current count. It returns
+`unknown` for conflicting evidence or mixed retained and new animals
+when the supplied facts do not settle coverage below the legacy
+ceiling. This evaluates the specified count rule only, not the general
+legality of keeping any particular animal.
+
 ## 489: turfgrass cutting duty
 
 [§§ 489-1 and 489-2A, PDF page 2](https://www.toronto.ca/legdocs/municode/1184_489.pdf#page=2)

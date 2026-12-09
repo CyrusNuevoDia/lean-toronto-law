@@ -67,6 +67,72 @@ theorem unknownGrandfatheringAtFour :
 
 end Dogs
 
+namespace RabbitsAndGuineaPigs
+
+/-! § 349-5C, E, F(1)–(2), September 1, 2026 capture, physical PDF page 10.
+Counts and eligibility are facts supplied to a bounded rule, not adjudications. -/
+
+inductive Legacy where
+  | none
+  | unknown
+  /-- The cutoff count is the number lawfully kept on December 1, 2022.
+  The retained count identifies original animals still kept; it excludes replacements. -/
+  | verified (cutoff : Nat) (retained : Nat)
+  deriving Repr, DecidableEq, BEq
+
+structure Facts where
+  /-- All counted animals are in or about the same Toronto dwelling unit. -/
+  inScope : Truth3
+  rabbits : Nat
+  guineaPigs : Nat
+  /-- An individual rescue-group member keeps this combination of animals for
+  or on behalf of the group. Unresolved mixed cases are supplied as unknown. -/
+  rescueCoversCombination : Truth3
+  legacy : Legacy
+  deriving Repr
+
+/-- For the excess-count exception, distinguish retaining the actual original
+animals from filling a slot with replacements. The model doesn't settle mixed
+retained and new animals below the legacy ceiling. -/
+def retentionCovers (total : Nat) : Legacy → Truth3
+  | .unknown => .unknown
+  | .none => .no
+  | .verified cutoff retained =>
+    if retained > total ∨ retained > cutoff then .unknown
+    else if cutoff ≤ 4 ∨ retained = 0 then .no
+    else if 10 ≤ cutoff ∧ 10 < retained then .no
+    else if retained = total then .yes else .unknown
+
+def assess (f : Facts) : Finding :=
+  let total := f.rabbits + f.guineaPigs
+  finding f.inScope (f.rescueCoversCombination.either (retentionCovers total f.legacy))
+    (decide (4 < total))
+
+theorem combinedGeneralBoundary (rabbits guineaPigs : Nat) :
+    assess ⟨.yes, rabbits, guineaPigs, .no, .none⟩ = .triggered ↔
+      4 < rabbits + guineaPigs := by
+  by_cases h : 4 < rabbits + guineaPigs <;> simp [assess, finding, Truth3.either, retentionCovers, h]
+
+theorem exactlyFourCombined :
+    assess ⟨.yes, 2, 2, .no, .none⟩ = .notTriggered := by decide
+
+theorem originalTenStillCovered :
+    assess ⟨.yes, 5, 5, .no, .verified 12 10⟩ = .exceptionApplies := by decide
+
+theorem originalElevenNotCovered :
+    assess ⟨.yes, 5, 6, .no, .verified 12 11⟩ = .triggered := by decide
+
+theorem noInventedReplacementPermission :
+    assess ⟨.yes, 3, 3, .no, .verified 7 5⟩ = .unknown := by decide
+
+theorem qualifyingRescueAtFive :
+    assess ⟨.yes, 2, 3, .yes, .none⟩ = .exceptionApplies := by decide
+
+theorem inconsistentRetainedCountIsUnknown :
+    assess ⟨.yes, 4, 2, .no, .verified 5 6⟩ = .unknown := by decide
+
+end RabbitsAndGuineaPigs
+
 namespace Turfgrass
 
 /-! Ch. 489, §§ 489-1, 489-2A. Dimensions are measured in whole millimetres. -/
@@ -162,6 +228,14 @@ def examples : List Demo :=
       Dogs.assess ⟨.yes, 4, 0, .yes, .no⟩⟩,
     ⟨"dogs-unknown", "dogs-cap", "4 counted dogs; retained-dog exception unknown", .unknown,
       Dogs.assess ⟨.yes, 4, 0, .no, .unknown⟩⟩,
+    ⟨"rabbits-guinea-pigs-four", "rabbits-guinea-pigs-cap", "2 rabbits and 2 guinea pigs; no exceptions", .notTriggered,
+      RabbitsAndGuineaPigs.assess ⟨.yes, 2, 2, .no, .none⟩⟩,
+    ⟨"rabbits-guinea-pigs-five", "rabbits-guinea-pigs-cap", "2 rabbits and 3 guinea pigs; no exceptions", .triggered,
+      RabbitsAndGuineaPigs.assess ⟨.yes, 2, 3, .no, .none⟩⟩,
+    ⟨"rabbits-guinea-pigs-retain-ten", "rabbits-guinea-pigs-cap", "10 of 12 original lawful animals retained; no rescue exception", .exceptionApplies,
+      RabbitsAndGuineaPigs.assess ⟨.yes, 5, 5, .no, .verified 12 10⟩⟩,
+    ⟨"rabbits-guinea-pigs-retain-eleven", "rabbits-guinea-pigs-cap", "11 of 12 original lawful animals retained; no rescue exception", .triggered,
+      RabbitsAndGuineaPigs.assess ⟨.yes, 5, 6, .no, .verified 12 11⟩⟩,
     ⟨"turfgrass-equality", "turfgrass-cut", "200 mm height, 200 mm length; qualifying private turf", .notTriggered,
       Turfgrass.assess ⟨.yes, 200, 200⟩⟩,
     ⟨"turfgrass-length", "turfgrass-cut", "100 mm height, 201 mm length; qualifying private turf", .triggered,

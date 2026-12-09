@@ -304,6 +304,7 @@ def bylawSearchBounds : List BylawBound := [
 
 def ruleAnchors : List RuleAnchor := [
   ⟨"dogs-cap", 349, "Dwelling-unit dog-count limit", "https://www.toronto.ca/legdocs/municode/1184_349.pdf", ["349-5A", "349-5C", "349-5D"], 9, "2026-09-01", "cd0e0ef37e88d020ff2a616d2aa271febf0962613df0c0c0ce1c4d20cf1544ca"⟩,
+  ⟨"rabbits-guinea-pigs-cap", 349, "Combined dwelling-unit rabbit and guinea pig limit", "https://www.toronto.ca/legdocs/municode/1184_349.pdf", ["349-5C", "349-5E", "349-5F(1)", "349-5F(2)"], 10, "2026-09-01", "cd0e0ef37e88d020ff2a616d2aa271febf0962613df0c0c0ce1c4d20cf1544ca"⟩,
   ⟨"turfgrass-cut", 489, "Private-land turfgrass cutting threshold", "https://www.toronto.ca/legdocs/municode/1184_489.pdf", ["489-1", "489-2A", "489-4"], 2, "2021-10-04", "1fb37b2d4b0ac9c8c358ceac6d8398b2f3924f9269fa2ed0b993e005fa1392f0"⟩,
   ⟨"construction-noise", 591, "Audible construction noise hours", "https://www.toronto.ca/legdocs/municode/1184_591.pdf", ["591-2.3A", "591-2.3B", "591-3.1", "591-3.2"], 6, "2024-11-14", "1a469ff858c82fabb395cb77039dcbf6d9cdbf98101bb6a6ce3ff1a4c0c11600"⟩
 ]

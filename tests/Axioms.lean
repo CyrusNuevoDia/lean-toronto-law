@@ -27,3 +27,10 @@ import TorontoLaw
 #print axioms TorontoLaw.Temporal.september29NotYetEffective
 #print axioms TorontoLaw.Temporal.september30Effective
 #print axioms TorontoLaw.Temporal.boundaryIsTheEffectiveDate
+#print axioms TorontoLaw.RabbitsAndGuineaPigs.combinedGeneralBoundary
+#print axioms TorontoLaw.RabbitsAndGuineaPigs.exactlyFourCombined
+#print axioms TorontoLaw.RabbitsAndGuineaPigs.originalTenStillCovered
+#print axioms TorontoLaw.RabbitsAndGuineaPigs.originalElevenNotCovered
+#print axioms TorontoLaw.RabbitsAndGuineaPigs.noInventedReplacementPermission
+#print axioms TorontoLaw.RabbitsAndGuineaPigs.qualifyingRescueAtFive
+#print axioms TorontoLaw.RabbitsAndGuineaPigs.inconsistentRetainedCountIsUnknown

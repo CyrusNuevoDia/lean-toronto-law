@@ -1,23 +1,40 @@
 # Lean Toronto Law
 
-A by-law can point you to another rule by number. What happens when you look
-up that exact number and can't find it?
+Open a by-law and you can read its words, not just its section number.
+This project turns the captured words of Toronto's chapter PDFs into
+typed Lean values, with pages, sections, and visible clause labels.
+For selected rules, it also gives Lean exact inputs and outcomes to
+check.
 
-Toronto's [zoning exception CR 347][exception] points to `40.10.2040(1)`.
-The [City-posted by-law, on page 2][signed], prints the same number. The
-[consolidated zoning text][dotted] has `40.10.20.40(1)`, with one more dot.
-The difference is in the published sources, not just in the web page.
+## Read a compiled rule
 
-This project records the numbers Toronto publishes and the pages where they
-appear. It compares citations against that record, then uses Lean, a proof
-checker, to verify selected results. In this case Lean checks that the first
-number is absent from the captured zoning anchors and the second is present.
-It doesn't decide whether the second is what the drafters meant.
+In the [Animals chapter, page 10][animals], the section on rabbits and
+guinea pigs counts both kinds of animal together. Under the basic cap,
+two of each gives four, which does not trigger the rule. Add one guinea
+pig and the outcome changes if no exception applies. Install [Elan][elan],
+then run these commands from the repository root:
+
+```sh
+lake exe toronto-law case rabbits-guinea-pigs-four
+lake exe toronto-law case rabbits-guinea-pigs-five
+```
+
+[Compile the captured PDFs](docs/COMPILED-LAW.md) to inspect the section
+body in Lean, including both clauses of the retention exception across
+the captured pages. The verified run builds 301 Lean shards from all
+128 pinned chapter PDFs. Original PDFs and generated full-text modules
+stay local and out of Git. The repository also audits the City's
+published indexes and pinpoint citations.
 
 ## Try the citation check
 
-Install [Elan][elan] and Python 3.10 or later. Run these commands from the
-repository root. Elan reads the pinned Lean version on the first build; it
+Toronto's [zoning exception CR 347][exception] points to `40.10.2040(1)`.
+The [City-posted by-law, on page 2][signed], prints the same number.
+The [consolidated zoning text][dotted] has `40.10.20.40(1)`, with one
+more dot. Lean can check what each captured text contains. It doesn't
+decide which number the drafters meant.
+
+Use Python 3.10 or later for the citation checks. Elan reads the pinned Lean version on the first build; it
 might need to download the toolchain. The checks use no third-party Python
 or Lean packages and run offline once the toolchain is installed.
 
@@ -89,9 +106,9 @@ python3 tools/enactments.py lookup 507-2026
 ./tools/verify.sh
 ```
 
-The [model notes](docs/MODELS.md) walk through three examples with stated
-facts and limits: a dog limit, turfgrass height and length, and construction
-noise. For source URLs, capture times, and file hashes, start with the
+The [model notes](docs/MODELS.md) describe the interpreted dog limit,
+combined rabbit and guinea pig limit, turfgrass height and length, and
+construction noise. For source URLs, capture times, and file hashes, start with the
 [publication audit](docs/AUDIT.md), [provision audit](docs/PROVISIONS.md),
 and [companion audit](docs/COMPANION.md).
 [Reproduce the snapshot](docs/REPRODUCE-PROMPT.md) with the script and
@@ -99,8 +116,8 @@ copyable agent prompt. The raw publisher inputs stay outside Git.
 [`AGENTS.md`](AGENTS.md) lists the checks for changes.
 
 **Read the result at the right level.** An index tells you what its publisher
-listed. A locator takes you to a source page. A proof checks a claim about
-those captured facts or a stated model. None of them tells you on its own
+listed. A locator takes you to a source page. A compiled section contains the
+captured text. A proof checks a claim about that data or a stated model. None of them tells you on its own
 what law applies to your situation. The project does not formalize every
 provision, replay every historical amendment, or evaluate zoning maps and
 parcel applicability. It is not a City publication or legal advice.
@@ -117,6 +134,7 @@ Traffic schedule summary source: Toronto's
 licensed under the [Open Government Licence – Toronto][ogl]. That licence
 applies to this open-data source, not to every linked City publication.
 
+[animals]: https://www.toronto.ca/legdocs/municode/1184_349.pdf#page=10
 [exception]: https://www.toronto.ca/zoning/bylaw_amendments/ZBL_NewProvision_Chapter900_11.htm#900.11.10(347)
 [signed]: https://www.toronto.ca/legdocs/bylaws/2021/law0333.pdf#page=2
 [dotted]: https://www.toronto.ca/zoning/bylaw_amendments/ZBL_NewProvision_Chapter40_10.htm#40.10.20.40(1)

@@ -8,6 +8,7 @@ relevant audit before changing extraction or proofs:
 - [Chapter indexes and drift](docs/AUDIT.md); [archive ID history](docs/ENACTMENTS.md).
 - [Municipal Code PDFs, section locators, and citations](docs/PROVISIONS.md).
 - [Separate zoning and traffic publications](docs/COMPANION.md).
+- [Compiled Lean text, source replay, and limits](docs/COMPILED-LAW.md).
 - [Handwritten Lean models and assumptions](docs/MODELS.md).
 
 ## Keep evidence and claims separate
@@ -32,7 +33,12 @@ relevant audit before changing extraction or proofs:
 ## Develop and verify
 
 - Use the Lean toolchain in `lean-toolchain`, Python 3.10+, and standard
-  libraries. Keep ordinary checks offline. Expect an initial Elan toolchain
+  libraries. Keep ordinary checks offline. If you
+  change the body compiler, run it on the exact pinned PDF captures and verify
+  a real multi-page query with `python3 tools/compile_law.py --inspect 349-5`.
+  A verified shard elaborates in Lean and reconstructs the corresponding
+  Poppler layout exactly. Keep its `.lean`, `.olean`, and local manifest in
+  the Git-ignored `.source-cache/compiled-law/` directory. Expect an initial Elan toolchain
   download on an unprovisioned machine. Source refresh and raw replay may
   also require Poppler and QPDF; use the layer-specific flags in the audits.
 - Do not edit generated `TorontoLaw/Generated.lean`,

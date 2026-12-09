@@ -14,6 +14,21 @@
     "url": "https://www.toronto.ca/legdocs/municode/1184_349.pdf"
   },
   {
+    "chapter": 349,
+    "edition_date": "2026-09-01",
+    "id": "rabbits-guinea-pigs-cap",
+    "pdf_page": 10,
+    "pdf_sha256": "cd0e0ef37e88d020ff2a616d2aa271febf0962613df0c0c0ce1c4d20cf1544ca",
+    "sections": [
+      "349-5C",
+      "349-5E",
+      "349-5F(1)",
+      "349-5F(2)"
+    ],
+    "title": "Combined dwelling-unit rabbit and guinea pig limit",
+    "url": "https://www.toronto.ca/legdocs/municode/1184_349.pdf"
+  },
+  {
     "chapter": 489,
     "edition_date": "2021-10-04",
     "id": "turfgrass-cut",

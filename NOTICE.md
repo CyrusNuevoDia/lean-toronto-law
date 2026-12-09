@@ -19,7 +19,10 @@
 
 The expanded provision and companion snapshots contain structural evidence
 (numbered anchors, publication metadata, citation tokens, and aggregates),
-not bulk extracted legal text, PDFs, or parcel records.
+not bulk extracted legal text, PDFs, or parcel records. The local compiler
+can generate full-text Lean values from exact source PDFs, but those values
+and their compiled modules stay in a Git-ignored directory and are not
+part of the public repository.
 
 Traffic schedule summary source: City of Toronto,
 [Traffic and parking by-law schedules](https://open.toronto.ca/dataset/traffic-and-parking-by-law-schedules).

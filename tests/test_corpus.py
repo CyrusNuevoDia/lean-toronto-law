@@ -67,7 +67,7 @@ class SnapshotTests(unittest.TestCase):
 
     def test_rule_mismatched_source_url_fails(self):
         rs = deepcopy(R)
-        rs[0]["url"] = rs[1]["url"]
+        rs[0]["url"] = next(r["url"] for r in rs if r["chapter"] != rs[0]["chapter"])
         with self.assertRaisesRegex(corpus.CorpusError, "rule PDF mismatches catalogue source"):
             corpus.audit(S, rs)
 
