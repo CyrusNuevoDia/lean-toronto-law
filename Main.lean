@@ -34,7 +34,7 @@ def notFound (message : String) : IO UInt32 := do
   pure 1
 
 def printUsage : IO UInt32 := do
-  IO.eprintln "Usage: toronto-law audit | chapter <id> | amendment <number-year> | bylaw-bound <year> | rules | cases | case <id>"
+  IO.eprintln "Usage: toronto-law audit | chapter <id> | amendment <number-year> | bylaw-bound <year> | rules | cases | case <id> | repeal-832 <YYYYMMDD>"
   pure 2
 
 def main (args : List String) : IO UInt32 := do
@@ -75,6 +75,16 @@ def main (args : List String) : IO UInt32 := do
       | some b =>
         IO.println s!"{year}: the captured lookup form admits numbers 1–{b.maxNumber}. This is not an enactment list."
         pure 0
+  | ["repeal-832", key] =>
+    match key.toNat? with
+    | some day =>
+      if key.length != 8 || !Temporal.isCalendarDay day then printUsage
+      else
+        IO.println s!"By-law {Temporal.chapter832.bylawId}, Chapter {Temporal.chapter832.chapter}: enacted {Temporal.chapter832.enacted}, effective {Temporal.chapter832.effective}."
+        IO.println s!"At ordered ISO date key {day}, this specific repeal is effective: {Temporal.repealEffective Temporal.chapter832 day}."
+        IO.println s!"Source: {Temporal.chapter832.url}"
+        pure 0
+    | none => printUsage
   | ["rules"] =>
     for r in ruleAnchors do showAnchor r
     pure 0

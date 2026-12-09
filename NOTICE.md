@@ -15,3 +15,10 @@
   for this repository has been selected; this is a private local working copy.
 - The models are a research demonstration, not legal advice, a certification
   of legal compliance or an official consolidation.
+
+The expanded provision and companion snapshots contain structural evidence
+(numbered anchors, publication metadata, citation tokens, and aggregates),
+not bulk extracted legal text, PDFs, or parcel records. The separately
+licensed traffic export measurements contain information licensed under the
+[Open Government Licence – Toronto](https://open.toronto.ca/open-data-licence/).
+That attribution is not a claim that all City documents have that licence.

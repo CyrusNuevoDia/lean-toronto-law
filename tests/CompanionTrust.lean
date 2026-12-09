@@ -1,0 +1,4 @@
+import TorontoLaw.CompanionZoning
+
+#print axioms TorontoLaw.CompanionZoning.printedCitationNotIndexed
+#print axioms TorontoLaw.CompanionZoning.dottedComparatorIndexed

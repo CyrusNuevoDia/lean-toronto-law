@@ -22,3 +22,8 @@ import TorontoLaw
 #print axioms TorontoLaw.ConstructionNoise.eveningToTheMinute
 #print axioms TorontoLaw.ConstructionNoise.validExceptionAtNight
 #print axioms TorontoLaw.allExamplesVerified
+#print axioms TorontoLaw.Temporal.enactmentPrecedesEffect
+#print axioms TorontoLaw.Temporal.enactmentDateDoesNotTriggerRepeal
+#print axioms TorontoLaw.Temporal.september29NotYetEffective
+#print axioms TorontoLaw.Temporal.september30Effective
+#print axioms TorontoLaw.Temporal.boundaryIsTheEffectiveDate

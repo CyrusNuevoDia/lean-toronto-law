@@ -1,9 +1,16 @@
 # Lean Toronto Law
 
-A reproducible audit of two official Toronto Municipal Code indexes, a separate
-37,151-record City by-law archive inventory, and three source-linked Lean 4 models. The index tells us what Toronto links; the
-proofs tell us what precisely stated models do. Neither tells us what the law
-requires in a particular case.
+A reproducible audit of Toronto's municipal-law publications, separating the
+catalogue, provision-level evidence, and what Lean's proofs actually show.
+It does not tell you what the law requires in a particular case.
+
+**Deep snapshot:** [all 128 linked Municipal Code PDFs](docs/PROVISIONS.md),
+3,287 observed numbered section IDs, 3,248 citation candidates, and 638 distinct
+exact target/page claims checked by Lean. One of the 129 listed chapters has
+no PDF link. The separate [companion audit](docs/COMPANION.md) checks 158 linked
+zoning HTML pages and 45 traffic schedule PDFs, and reconciles 78,617 rows
+from the City's structured traffic export. The original 37,151-record by-law
+publication inventory is preserved, not passed off as full legal text.
 
 ## See it in a minute
 
@@ -21,6 +28,9 @@ lake exe toronto-law amendment 131-2026
 lake exe toronto-law case construction-saturday-0859
 lake exe toronto-law case construction-saturday-0900
 python3 tools/enactments.py lookup 507-2026
+python3 tools/provisions.py lookup 27-18.4
+python3 tools/companion.py lookup schedule 17B
+lake exe toronto-law repeal-832 20260930
 ./tools/verify.sh
 ```
 
@@ -49,8 +59,8 @@ least one different field.
   evidence than a table title, not a general current-law guarantee.
 - **24 recent amendment links** on the public index have a displayed 2027 year,
   past the capture year and absent from the Clerk form's annual search bounds.
-  The project records the actual labels and links; it does not infer future
-  enactment, the meaning of the date, or whether the documents exist or apply.
+  The deep snapshot includes official PDF-byte fingerprints for all 24,
+  separately labelled. This does not settle their enactment or applicability.
 
 The [Clerk by-law lookup form](https://www.toronto.ca/legdocs/bylaws/lawlists.htm)
 observably supplies 29 annual number bounds, from 1998 through 2026. These
@@ -60,10 +70,10 @@ by-law IDs**, 1998–2026, of which nine are visible without a document link. Al
 83 Clerk chapter amendment links and all 73 public links inside that year span
 match archive IDs and document paths. The 24 public 2027 links are outside the
 archive scope, not counted as broken links. The archive is metadata, not the
-text of every enactment. Traffic schedules, zoning texts, repeals, exceptions,
-PDF hyperlinks, and intergovernmental legal dependencies are not exhaustively
-modelled. Chapter 950's schedule note points to the separate
-status registry. No City affiliation.
+text of every enactment. [Companion sources](docs/COMPANION.md) track all linked traffic schedule PDFs
+and reachable zoning HTML separately. The formalized rule and date examples,
+numeric citation extraction, maps and external dependencies do not exhaust
+the law. No City affiliation.
 
 ## Three proof surfaces
 

@@ -44,3 +44,23 @@ and the result readable. Judge it by a clean Lean kernel build, raw and
 normalized source readback, deterministic code generation and adversarial
 fixtures, not by calling the entire Code formalized.
 ```
+
+## Depth verifier for the expanded publication audit
+
+1. From a clean export before declaring success, run the ordinary verifier
+   against the previous audit plus the provision and companion layers.
+   Generated certificates must match the compact snapshots exactly.
+2. Account for every publication denominator explicitly: all 129 chapter
+   dispositions, all 128 linked chapter PDFs, all indexed recent amendment
+   PDFs, the complete linked 950 schedule manifest, the entire bounded
+   reachable zoning HTML graph, and all structured feed template IDs.
+3. Reproduce the snapshotted bytes against source digests when the original
+   inputs are available. Implement no hidden download in normal tests. Check
+   manual PDF destinations and annotated citation pages, a wrong physical
+   page, repeated contents, ambiguity, and explicit unresolved cases.
+4. Look up several exact source links and compare the real 507-2026
+   September 29/30 transition. Try to prove the deliberately false
+   date, section locator, and Saturday rule; each must fail.
+5. Outside the captured universe, say exactly what was not crawled, parsed,
+   or proved. Presence, dates, and Reserved metadata are finite observations,
+   not a legal advice engine.
