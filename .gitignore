@@ -14,6 +14,10 @@ scratch/
 *.htm
 *.html
 
-# Publisher exports are local-only; the reproduction script uses an external workspace.
+# Keep original publisher files and local evidence out of Git.
+*.olean
+*.ilean
+*.olean.*
+*.ilean.*
 /.source-cache/
 /publisher-exports/

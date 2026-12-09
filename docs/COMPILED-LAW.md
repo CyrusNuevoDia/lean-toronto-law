@@ -5,44 +5,60 @@ there. To do that, the compiler puts the text in Lean values. In this
 example, the heading starts on page 9 of the captured Animals chapter;
 paragraphs C through F continue on page 10, including F(1) and F(2).
 
-## Build the law snapshot
+## Read and build the checked-in release
 
-Install the repository's pinned Lean and Poppler versions. Obtain the
-original PDFs using [the reproduction workflow](REPRODUCE-PROMPT.md).
-From the repository root, point the compiler at the external directory
-containing the matching `c<chapter>.pdf` files:
+You can browse the generated [Lean source](../TorontoCompiled/) without
+downloading any PDF. For the examples and builds, install the pinned Lean
+toolchain and run these commands from the repository root:
 
 ```sh
-python3 tools/compile_law.py --raw /path/to/workspace/provisions/raw --name pinned
-python3 tools/compile_law.py --inspect 349-5 --name pinned
+python3 tools/compile_law.py --inspect 349-5 --published --text
+lake build TorontoCompiled
+python3 tools/release_chapters.py verify
 ```
 
-The first command checks the pinned PDF sizes and SHA-256 hashes, converts
-the captured text layer, generates Lean modules, and asks Lean to build
-every shard. Lean then renders the text back to a byte-for-byte match for
-the Poppler layout extraction. The second command imports the compiled
-Lean values, not the JSON index. For this section, it reports the heading
-on page 9 and both F clause paths on page 10. Add `--text` to display that
-section's text locally. Do not publish the resulting text or files.
+The query imports the Animals chapter's Lean values. The build checks
+all 301 shards. The verifier also reconstructs the captured text from
+the public Lean values and compares each shard's layout hash against the
+[release manifest](../TorontoCompiled/manifest.json). It does not print
+the entire corpus to build logs.
 
-If you want a smaller check, add `--chapter 349` to the first command. Use
-a new `--name` for each build. The compiler writes `.lean` files, compiled
-`.olean` files, and a replay manifest in the Git-ignored
-`.source-cache/compiled-law/<name>/` directory. A failed build can leave
-partial output, but it does not write a success manifest. The checked-in
-build does not depend on any of those files.
-
-For example, with `LEAN_PATH` including the local shard directory as well
-as the project library, this is valid Lean:
+You can import one shard without importing every chapter:
 
 ```lean
-import C349.P1
+import TorontoCompiled.C349.P1
 
 open TorontoLaw.CompiledLaw
 
 #eval (TorontoCompiled.C349.P1.captured.query "349-5").map fun (page, block) =>
   (page, block.role, block.clausePath)
 ```
+
+## Rebuild from the original PDFs
+
+Install the pinned Poppler version and use the
+[reproduction workflow](REPRODUCE-PROMPT.md) to obtain the matching
+`c<chapter>.pdf` files in a directory outside the checkout:
+
+```sh
+python3 tools/compile_law.py --raw /path/to/workspace/provisions/raw --name replay
+python3 tools/release_chapters.py compare --from-cache .source-cache/compiled-law/replay
+```
+
+The compiler checks the original PDF sizes and SHA-256s, generates
+typed Lean values, and asks Lean to render each shard back to the
+original text layout. The comparison then verifies that the public
+release matches this rebuild. The publication step only adds an
+attribution header, removes the replay command that prints all text on
+build, and generates the import list and manifest. It does not edit the
+text data. See [the rights notice](../NOTICE.md) for the scope of this
+release.
+
+For a smaller local check, add `--chapter 349` to the compiler command
+and query with `--inspect 349-5 --name replay` instead of `--published`.
+Use a fresh `--name` for each build. A partial compiler run does not write
+a success manifest. Original PDFs, replays, and Lean build objects stay
+outside tracked files.
 
 ## What the typed values contain
 

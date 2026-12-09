@@ -23,12 +23,18 @@ lake exe toronto-law case rabbits-guinea-pigs-four
 lake exe toronto-law case rabbits-guinea-pigs-five
 ```
 
-[Compile the captured PDFs](docs/COMPILED-LAW.md) to inspect the section
-body in Lean, including both clauses of the retention exception across
-the captured pages. The verified run builds 301 Lean shards from all
-128 pinned chapter PDFs. Original PDFs and generated full-text modules
-stay local and out of Git. The repository also audits the City's
-published indexes and pinpoint citations.
+[Read the compiled chapter text](TorontoCompiled/) in GitHub, or query
+the section in Lean from a fresh checkout:
+
+```sh
+python3 tools/compile_law.py --inspect 349-5 --published --text
+```
+
+The checked-in release contains 301 Lean shards from all 128 pinned
+chapter PDFs. Run `lake build TorontoCompiled` to build every shard.
+[Verify or rebuild the release](docs/COMPILED-LAW.md) to check it against
+the pinned evidence. Raw PDFs, source caches, and compiled objects stay
+out of Git.
 
 ## Try the citation check
 
@@ -131,8 +137,9 @@ parcel applicability. It is not a City publication or legal advice.
 
 [Lean Montréal Law][montreal] and [Lean Canadian Law][canadian] inspired
 this independent project. See [`NOTICE.md`](NOTICE.md) for City-source
-attribution and reuse limits. The repository contains structural metadata
-and proof inputs, not the underlying City PDFs, pages, or data export.
+attribution and reuse limits. The repository contains chapter text represented as Lean, structural
+metadata, and proof inputs, not the underlying City PDFs, source HTML,
+or separate data exports.
 
 Traffic schedule summary source: Toronto's
 [Traffic and parking by-law schedules][traffic]. Contains information

@@ -38,9 +38,12 @@ relevant audit before changing extraction or proofs:
   change the body compiler, run it on the exact pinned PDF captures and verify
   a real multi-page query with `python3 tools/compile_law.py --inspect 349-5`.
   A verified shard elaborates in Lean and reconstructs the corresponding
-  Poppler layout exactly. Keep its `.lean`, `.olean`, and local manifest in
-  the Git-ignored `.source-cache/compiled-law/` directory. Expect an initial Elan toolchain
-  download on an unprovisioned machine. Source refresh and raw replay may
+  Poppler layout exactly. Keep independent replays in the Git-ignored
+  `.source-cache/compiled-law/` directory. The maintainer-authorized
+  `TorontoCompiled/` release contains only generated Lean source and a source
+  manifest. Run `python3 tools/release_chapters.py verify` after changing it.
+  Expect an initial Elan toolchain download on an unprovisioned machine.
+  Source refresh and raw replay may
   also require Poppler and QPDF; use the layer-specific flags in the audits.
 - Do not edit generated `TorontoLaw/Generated.lean`,
   `TorontoLaw/ProvisionCertificates.lean`, `TorontoLaw/CompanionZoning.lean`,
@@ -72,9 +75,9 @@ relevant audit before changing extraction or proofs:
 
 ## Keep the repository shareable
 
-- Commit original project code, reviewed proof fixtures, compact structural
-  metadata, and source locators, not raw City PDFs/HTML, bulk transcribed
-  text, full export rows, city logos, or parcel/staff/account records.
+- Keep the checked-in full chapter text limited to the maintainer-authorized
+  release. Do not add other publisher text, raw City PDFs/HTML, full export
+  rows, city logos, or parcel/staff/account records to Git.
 - Review the staged diff and outgoing history for third-party material,
   generated build files, local or personal paths, credentials, and raw
   captures. Keep `.lake/`, local caches, and raw replay sources out of Git.

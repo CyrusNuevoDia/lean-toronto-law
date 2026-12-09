@@ -5,6 +5,9 @@ defaultTargets = ["TorontoLaw", "toronto-law"]
 [[lean_lib]]
 name = "TorontoLaw"
 
+[[lean_lib]]
+name = "TorontoCompiled"
+
 [[lean_exe]]
 name = "toronto-law"
 root = "Main"

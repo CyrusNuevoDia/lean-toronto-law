@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compile verified chapter PDF bodies to typed, local-only Lean modules."""
+"""Compile verified chapter PDFs locally or query the released Lean text."""
 from __future__ import annotations
 
 import argparse
@@ -245,12 +245,12 @@ def compile_one(data):
             "sectionIDs":len(heading_keys), "roles": dict(role_lines), "shards": replays}
 
 
-def inspect(name: str, section: str, show_body: bool) -> None:
+def inspect(name: str, section: str, show_body: bool, published: bool = False) -> None:
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,63}", name) or name in {".", ".."}:
         raise ValueError("--name must be a short basename, without path components")
     if not re.fullmatch(r"[1-9][0-9]{0,3}-[A-Z]?[0-9]+(?:\.[0-9]+)*[A-Z]?", section):
         raise ValueError("--inspect takes a canonical chapter-section ID, for example 349-5")
-    out = OUTPUT / name
+    out = ROOT / "TorontoCompiled" if published else OUTPUT / name
     if out.resolve() != out:
         raise ValueError("refusing an output reached through a symbolic link")
     manifest = json.loads((out / "manifest.json").read_text())
@@ -264,10 +264,10 @@ def inspect(name: str, section: str, show_body: bool) -> None:
         rel = f"C{chapter_id}/P{first}.lean"
         if not isinstance(first, int) or first < 1 or shard["file"] != rel:
             raise ValueError("unexpected Lean module in the local manifest")
-        if provisions.sha((out / rel).read_bytes()) != shard["moduleSHA256"]:
+        if provisions.sha((out / rel).read_bytes()) != shard["publishedModuleSHA256" if published else "moduleSHA256"]:
             raise ValueError(f"chapter {chapter_id}, beginning at page {first}: generated source changed")
         names.append(f"C{chapter_id}.P{first}")
-    program = "\n".join("import " + module for module in names) + """
+    program = "\n".join("import " + ("TorontoCompiled." if published else "") + module for module in names) + """
 open TorontoLaw.CompiledLaw
 
 def main : IO Unit := do
@@ -282,6 +282,11 @@ def main : IO Unit := do
     with tempfile.TemporaryDirectory(prefix="toronto-compiled-query-") as tmp:
         scratch = Path(tmp) / "Inspect.lean"
         scratch.write_text(program)
+        if published:
+            subprocess.run(["lake", "build", *("+TorontoCompiled." + name for name in names)],
+                           cwd=ROOT, check=True, stdout=sys.stderr)
+            subprocess.run(["lake", "env", "lean", "--run", str(scratch)], cwd=ROOT, check=True)
+            return
         # Lake sets the library search path first; add only this ignored local
         # shard root for these explicit imports.
         command = 'export LEAN_PATH="$1${LEAN_PATH:+:$LEAN_PATH}"; exec lean --run "$2"'
@@ -294,7 +299,8 @@ def main():
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--raw", type=Path, help="external directory containing pinned c<chapter>.pdf inputs")
     mode.add_argument("--inspect", metavar="SECTION", help="query a compiled section through Lean")
-    parser.add_argument("--text", action="store_true", help="print the selected original text locally with --inspect")
+    parser.add_argument("--text", action="store_true", help="print the selected text with --inspect")
+    parser.add_argument("--published", action="store_true", help="query the checked-in corpus with --inspect")
     parser.add_argument("--name", default="pinned", help="fresh output basename under .source-cache/compiled-law")
     parser.add_argument("--chapter", type=int, action="append", help="limit to selected captured chapter(s); repeat as needed")
     parser.add_argument("--jobs", type=int, default=4, choices=range(1,9), metavar="1..8")
@@ -302,10 +308,10 @@ def main():
     args = parser.parse_args()
 
     if args.inspect:
-        inspect(args.name, args.inspect, args.text)
+        inspect(args.name, args.inspect, args.text, args.published)
         return
-    if args.text:
-        parser.error("--text requires --inspect")
+    if args.text or args.published:
+        parser.error("--text and --published require --inspect")
     raw, out = prepare(args)
     snapshot = json.loads((ROOT / "data/provisions/sources.json").read_text())
     needed_version = snapshot.get("parser_tools", {}).get("pdftotext")

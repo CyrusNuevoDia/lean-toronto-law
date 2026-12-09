@@ -1,0 +1,102 @@
+-- Generated from the cited City of Toronto chapter capture.
+-- Unofficial transcription. See NOTICE.md for attribution and reuse.
+import TorontoLaw.CompiledLaw
+
+open TorontoLaw.CompiledLaw
+
+namespace TorontoCompiled.C112.P1
+
+def captured : Shard := ⟨⟨112, "https://www.toronto.ca/legdocs/municode/toronto-code-112.pdf", "7e63ec3e14fac9c49c6e386b1999f31246e71408a371d7860600faf4a0476ebe", 3, "2026-12-09T15:20:11+00:00", #["December 13, 2018"]⟩, #[
+  ⟨1, #[
+    ⟨1, .pageFurniture, none, #[], #["                                          TORONTO MUNICIPAL CODE", "                                        CHAPTER 112, INVESTMENT BOARD"], #[]⟩,
+    ⟨3, .blank, none, #[], #[""], #[]⟩,
+    ⟨4, .frontMatter, none, #[], #["                                                         Chapter 112"], #[]⟩,
+    ⟨5, .blank, none, #[], #[""], #[]⟩,
+    ⟨6, .frontMatter, none, #[], #["                                                    INVESTMENT BOARD"], #[]⟩,
+    ⟨7, .blank, none, #[], #[""], #[]⟩,
+    ⟨8, .frontMatter, none, #[], #["                                                         ARTICLE 1", "                                                          General", "§ 112-1.1. Definitions."], #[]⟩,
+    ⟨11, .blank, none, #[], #[""], #[]⟩,
+    ⟨12, .frontMatter, none, #[], #["                                                         ARTICLE 2", "                                                    Establishment of Board", "§ 112-2.1. Establishment.", "§ 112-2.2. Mandates."], #[]⟩,
+    ⟨16, .blank, none, #[], #[""], #[]⟩,
+    ⟨17, .frontMatter, none, #[], #["                                                        ARTICLE 3", "                                                     Board Composition", "§ 112-3.1. Members.", "§ 112-3.2. Eligibility and qualifications."], #[]⟩,
+    ⟨21, .blank, none, #[], #[""], #[]⟩,
+    ⟨22, .frontMatter, none, #[], #["                                                         ARTICLE 4", "                                                           Term", "§ 112-4.1. Term of members' appointment."], #[]⟩,
+    ⟨25, .blank, none, #[], #[""], #[]⟩,
+    ⟨26, .frontMatter, none, #[], #["[History: Adopted by the Council of the City of Toronto May 26, 2017 by By-law 587-2017.", "Amendments noted where applicable.]"], #[⟨587, 2017⟩]⟩,
+    ⟨28, .blank, none, #[], #[""], #[]⟩,
+    ⟨29, .frontMatter, none, #[], #["General References"], #[]⟩,
+    ⟨30, .blank, none, #[], #[""], #[]⟩,
+    ⟨31, .frontMatter, none, #[], #["City of Toronto Act, 2006 - See S.O. 2006, c. 11."], #[]⟩,
+    ⟨32, .blank, none, #[], #["", ""], #[]⟩,
+    ⟨34, .frontMatter, none, #[], #["                                                         ARTICLE 1", "                                                          General"], #[]⟩,
+    ⟨36, .blank, none, #[], #[""], #[]⟩,
+    ⟨37, .sectionHeading, some ⟨"112-1.1", #[#[]], #["text_body_candidate"], 1, 37⟩, #[], #["§ 112-1.1 Definitions."], #[]⟩,
+    ⟨38, .continuation, some ⟨"112-1.1", #[#[]], #["text_body_candidate"], 1, 37⟩, #[], #["As used in this Chapter, the following terms shall have the meaning indicated.", "ACT - City of Toronto Act, 2006.", "MEMBER - A member of the Investment Board including the Chair.", "REGULATION - Ontario Regulation 610/06 under the Act."], #[]⟩,
+    ⟨42, .blank, none, #[], #["", "", "", ""], #[]⟩,
+    ⟨46, .pageFurniture, none, #[], #["                                                            112-1                December 13, 2018"], #[]⟩,
+    ⟨47, .blank, none, #[], #[""], #[]⟩
+  ]⟩,
+  ⟨2, #[
+    ⟨1, .pageFurniture, none, #[], #["                                         TORONTO MUNICIPAL CODE", "                                       CHAPTER 112, INVESTMENT BOARD"], #[]⟩,
+    ⟨3, .blank, none, #[], #[""], #[]⟩,
+    ⟨4, .continuation, some ⟨"112-1.1", #[#[]], #["text_body_candidate"], 1, 37⟩, #[], #["CHIEF FINANCIAL OFFICER AND TREASURER - The person appointed by Council as", "Chief Financial Officer and Treasurer, and as Treasurer under section 138 of the Act. [Amended", "2018-07-27 by By-law 1206-2018; 2018-12-13 by By-law 17-2019 1]"], #[⟨17, 2019⟩, ⟨1206, 2018⟩]⟩,
+    ⟨7, .blank, none, #[], #[""], #[]⟩,
+    ⟨8, .divisionHeading, none, #[], #["                                                        ARTICLE 2"], #[]⟩,
+    ⟨9, .unassigned, none, #[], #["                                                   Establishment of Board"], #[]⟩,
+    ⟨10, .sectionHeading, some ⟨"112-2.1", #[#[]], #["text_body_candidate"], 2, 10⟩, #[], #["§ 112-2.1. Establishment."], #[]⟩,
+    ⟨11, .clause, some ⟨"112-2.1", #[#[]], #["text_body_candidate"], 2, 10⟩, #["A."], #["A.        A City board known as the Investment Board is established to act on behalf of Council"], #[]⟩,
+    ⟨12, .continuation, some ⟨"112-2.1", #[#[]], #["text_body_candidate"], 2, 10⟩, #["A."], #["          for the purposes of exercising control and management of the City's investment of City", "          funds not immediately required by the City."], #[]⟩,
+    ⟨14, .clause, some ⟨"112-2.1", #[#[]], #["text_body_candidate"], 2, 10⟩, #["B."], #["B.        The Investment Board is a City board and is an agent of the City for the purposes set out"], #[]⟩,
+    ⟨15, .continuation, some ⟨"112-2.1", #[#[]], #["text_body_candidate"], 2, 10⟩, #["B."], #["          in this chapter."], #[]⟩,
+    ⟨16, .blank, none, #[], #[""], #[]⟩,
+    ⟨17, .sectionHeading, some ⟨"112-2.2", #[#[]], #["text_body_candidate"], 2, 17⟩, #[], #["§ 112-2.2. Mandate."], #[]⟩,
+    ⟨18, .clause, some ⟨"112-2.2", #[#[]], #["text_body_candidate"], 2, 17⟩, #["A."], #["A.        Commencing, January 1, 2018, City Council's powers and duties to invest the City's"], #[]⟩,
+    ⟨19, .continuation, some ⟨"112-2.2", #[#[]], #["text_body_candidate"], 2, 17⟩, #["A."], #["          funds not immediately required by the City are delegated to the Investment Board."], #[]⟩,
+    ⟨20, .clause, some ⟨"112-2.2", #[#[]], #["text_body_candidate"], 2, 17⟩, #["B."], #["B.        The Investment Board shall adopt an Investment Plan that implements the Investment"], #[]⟩,
+    ⟨21, .continuation, some ⟨"112-2.2", #[#[]], #["text_body_candidate"], 2, 17⟩, #["B."], #["          Policy adopted by Council, which Investment Plan shall:"], #[]⟩,
+    ⟨22, .clause, some ⟨"112-2.2", #[#[]], #["text_body_candidate"], 2, 17⟩, #["B.", "(1)"], #["          (1)        Set out how the Investment Board will invest the City's funds; and"], #[]⟩,
+    ⟨23, .clause, some ⟨"112-2.2", #[#[]], #["text_body_candidate"], 2, 17⟩, #["B.", "(2)"], #["          (2)        The Investment Board's projections of the portions of the City's portfolio of"], #[]⟩,
+    ⟨24, .continuation, some ⟨"112-2.2", #[#[]], #["text_body_candidate"], 2, 17⟩, #["B.", "(2)"], #["                     investments to be invested at the end of the year in each type of security selected", "                     by the Investment Board."], #[]⟩,
+    ⟨26, .clause, some ⟨"112-2.2", #[#[]], #["text_body_candidate"], 2, 17⟩, #["C."], #["C.        The Investment Board shall exercise its powers and duties in accordance with the"], #[]⟩,
+    ⟨27, .continuation, some ⟨"112-2.2", #[#[]], #["text_body_candidate"], 2, 17⟩, #["C."], #["          Investment Policy adopted by Council, its Investment Plan adopted under Subsection B,", "          and in accordance with the prudent investor standard required by the Regulation."], #[]⟩,
+    ⟨29, .clause, some ⟨"112-2.2", #[#[]], #["text_body_candidate"], 2, 17⟩, #["D."], #["D.        The Investment Board may retain agents to act on its behalf in accordance with the"], #[]⟩,
+    ⟨30, .continuation, some ⟨"112-2.2", #[#[]], #["text_body_candidate"], 2, 17⟩, #["D."], #["          Regulation."], #[]⟩,
+    ⟨31, .blank, none, #[], #[""], #[]⟩,
+    ⟨32, .divisionHeading, none, #[], #["                                                         ARTICLE 3"], #[]⟩,
+    ⟨33, .unassigned, none, #[], #["                                                      Board Composition"], #[]⟩,
+    ⟨34, .sectionHeading, some ⟨"112-3.1", #[#[]], #["text_body_candidate"], 2, 34⟩, #[], #["§ 112-3.1. Members."], #[]⟩,
+    ⟨35, .clause, some ⟨"112-3.1", #[#[]], #["text_body_candidate"], 2, 34⟩, #["A."], #["A.        The Investment Board is composed of seven persons as follows:"], #[]⟩,
+    ⟨36, .blank, none, #[], #[""], #[]⟩,
+    ⟨37, .clause, some ⟨"112-3.1", #[#[]], #["text_body_candidate"], 2, 34⟩, #["A.", "(1)"], #["          (1)        A Chair appointed by Council; and"], #[]⟩,
+    ⟨38, .blank, none, #[], #["", "", "", ""], #[]⟩,
+    ⟨42, .editorial, some ⟨"112-3.1", #[#[]], #["text_body_candidate"], 2, 34⟩, #[], #["1", " Editor's Note: By-law 17-2019 deleted all references to the title \"Chief Financial Officer\" and replaced the title with \"Chief Financial", "Officer and Treasurer\". By-law 17-2019 is deemed to have come into force on October 23, 2018."], #[⟨17, 2019⟩]⟩,
+    ⟨45, .blank, none, #[], #["", ""], #[]⟩,
+    ⟨47, .pageFurniture, none, #[], #["                                                                 112-2                                             December 13, 2018"], #[]⟩,
+    ⟨48, .blank, none, #[], #[""], #[]⟩
+  ]⟩,
+  ⟨3, #[
+    ⟨1, .pageFurniture, none, #[], #["                             TORONTO MUNICIPAL CODE", "                           CHAPTER 112, INVESTMENT BOARD"], #[]⟩,
+    ⟨3, .blank, none, #[], #[""], #[]⟩,
+    ⟨4, .clause, some ⟨"112-3.1", #[#[]], #["text_body_candidate"], 2, 34⟩, #["A.", "(2)"], #["       (2)     Six members, one of whom will be the Chief Financial Officer and Treasurer."], #[]⟩,
+    ⟨5, .blank, none, #[], #[""], #[]⟩,
+    ⟨6, .sectionHeading, some ⟨"112-3.2", #[#[]], #["text_body_candidate"], 3, 6⟩, #[], #["§ 112-3.2. Eligibility and qualifications."], #[]⟩,
+    ⟨7, .clause, some ⟨"112-3.2", #[#[]], #["text_body_candidate"], 3, 6⟩, #["A."], #["A.     No member of the Board shall be:"], #[]⟩,
+    ⟨8, .clause, some ⟨"112-3.2", #[#[]], #["text_body_candidate"], 3, 6⟩, #["A.", "(1)"], #["       (1)     An officer or employee of the City, with the exception of the Chief Financial"], #[]⟩,
+    ⟨9, .continuation, some ⟨"112-3.2", #[#[]], #["text_body_candidate"], 3, 6⟩, #["A.", "(1)"], #["               Officer and Treasurer; or"], #[]⟩,
+    ⟨10, .clause, some ⟨"112-3.2", #[#[]], #["text_body_candidate"], 3, 6⟩, #["A.", "(2)"], #["       (2)     A Member of City Council."], #[]⟩,
+    ⟨11, .blank, none, #[], #[""], #[]⟩,
+    ⟨12, .divisionHeading, none, #[], #["                                             ARTICLE 4"], #[]⟩,
+    ⟨13, .unassigned, none, #[], #["                                               Term"], #[]⟩,
+    ⟨14, .sectionHeading, some ⟨"112-4.1", #[#[]], #["text_body_candidate"], 3, 14⟩, #[], #["§ 112-4.1. Term of members' appointment."], #[]⟩,
+    ⟨15, .clause, some ⟨"112-4.1", #[#[]], #["text_body_candidate"], 3, 14⟩, #["A."], #["A.     The term of the Investment Board members shall be four years until their successors are"], #[]⟩,
+    ⟨16, .continuation, some ⟨"112-4.1", #[#[]], #["text_body_candidate"], 3, 14⟩, #["A."], #["       appointed, served at pleasure of Council."], #[]⟩,
+    ⟨17, .clause, some ⟨"112-4.1", #[#[]], #["text_body_candidate"], 3, 14⟩, #["B."], #["B.     The terms of the members will be staggered by two year intervals. Three of the initial"], #[]⟩,
+    ⟨18, .continuation, some ⟨"112-4.1", #[#[]], #["text_body_candidate"], 3, 14⟩, #["B."], #["       members will be appointed for a term of two years, while three of the initial members", "       will be appointed for a term of four years."], #[]⟩,
+    ⟨20, .clause, some ⟨"112-4.1", #[#[]], #["text_body_candidate"], 3, 14⟩, #["C."], #["C.     No member shall serve on the Investment Board for more than two terms."], #[]⟩,
+    ⟨21, .blank, none, #[], #["", "", "", ""], #[]⟩,
+    ⟨25, .pageFurniture, none, #[], #["                                               112-3                            December 13, 2018"], #[]⟩,
+    ⟨26, .blank, none, #[], #[""], #[]⟩
+  ]⟩
+]⟩
+
+end TorontoCompiled.C112.P1

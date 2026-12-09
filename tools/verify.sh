@@ -9,6 +9,7 @@ python3 tools/provision_certificates.py check
 python3 tools/companion.py check
 python3 tools/schedule_feed.py check
 python3 tools/audit_findings.py check
+python3 tools/release_chapters.py check
 python3 -m unittest discover -s tests -v
 lake build
 axioms="$(lake env lean tests/Axioms.lean && lake env lean tests/ProvisionAxioms.lean && lake env lean tests/CompanionTrust.lean && lake env lean tests/CompiledLaw.lean)"

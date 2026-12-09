@@ -1,0 +1,103 @@
+-- Generated from the cited City of Toronto chapter capture.
+-- Unofficial transcription. See NOTICE.md for attribution and reuse.
+import TorontoLaw.CompiledLaw
+
+open TorontoLaw.CompiledLaw
+
+namespace TorontoCompiled.C397.P1
+
+def captured : Shard := ⟨⟨397, "https://www.toronto.ca/legdocs/municode/1184_397.pdf", "d1ab49a373044b6e946d94b9b7de24633b97d8456cde9627d0bde0fe3b1a0af5", 3, "2026-12-09T15:20:52+00:00", #["October 4, 2001"]⟩, #[
+  ⟨1, #[
+    ⟨1, .pageFurniture, none, #[], #["                                      TORONTO MUNICIPAL CODE", "                                 CHAPTER 397, COMMUNITY SAFETY ZONES"], #[]⟩,
+    ⟨3, .blank, none, #[], #[""], #[]⟩,
+    ⟨4, .frontMatter, none, #[], #["                                                           Chapter 397"], #[]⟩,
+    ⟨5, .blank, none, #[], #[""], #[]⟩,
+    ⟨6, .frontMatter, none, #[], #["                                            COMMUNITY SAFETY ZONES"], #[]⟩,
+    ⟨7, .blank, none, #[], #[""], #[]⟩,
+    ⟨8, .frontMatter, none, #[], #["§ 397-1. Designation of community safety zones."], #[]⟩,
+    ⟨9, .blank, none, #[], #[""], #[]⟩,
+    ⟨10, .frontMatter, none, #[], #["§ 397-2. Schedule A."], #[]⟩,
+    ⟨11, .blank, none, #[], #[""], #[]⟩,
+    ⟨12, .frontMatter, none, #[], #["§ 397-3. Offences."], #[]⟩,
+    ⟨13, .blank, none, #[], #[""], #[]⟩,
+    ⟨14, .frontMatter, none, #[], #["§ 397-4. Conflicting provisions."], #[]⟩,
+    ⟨15, .blank, none, #[], #[""], #[]⟩,
+    ⟨16, .frontMatter, none, #[], #["Schedule A, Community Safety Zones"], #[]⟩,
+    ⟨17, .blank, none, #[], #[""], #[]⟩,
+    ⟨18, .frontMatter, none, #[], #["[HISTORY: Adopted by the Council of the City of Toronto 1998-12-17 by By-law No. 894-", "1998. 1 Amendments noted where applicable.]"], #[]⟩,
+    ⟨20, .blank, none, #[], #[""], #[]⟩,
+    ⟨21, .frontMatter, none, #[], #["General References"], #[]⟩,
+    ⟨22, .blank, none, #[], #[""], #[]⟩,
+    ⟨23, .frontMatter, none, #[], #["Temporary closing of highways - See Ch. 937.", "Traffic and parking - See Ch. 950.", "Highway Traffic Act, 1990 - See R.S.O. 1990, c. H.8."], #[]⟩,
+    ⟨26, .blank, none, #[], #["", ""], #[]⟩,
+    ⟨28, .sectionHeading, some ⟨"397-1", #[#[]], #["outline_and_text"], 1, 28⟩, #[], #["§ 397-1. Designation of community safety zones."], #[]⟩,
+    ⟨29, .blank, none, #[], #[""], #[]⟩,
+    ⟨30, .continuation, some ⟨"397-1", #[#[]], #["outline_and_text"], 1, 28⟩, #[], #["When any City of Toronto road or portion of road as set out in Columns 1, 2 and 3 of Schedule A", "at the end of this chapter has been marked to comply with the Highway Traffic Act and the", "regulations made thereunder, said road or portion of road shall be designated as a community", "safety zone within the meaning of section 214.1 of the Highway Traffic Act."], #[]⟩,
+    ⟨34, .blank, none, #[], #[""], #[]⟩,
+    ⟨35, .sectionHeading, some ⟨"397-2", #[#[]], #["outline_and_text"], 1, 35⟩, #[], #["§ 397-2. Schedule A."], #[]⟩,
+    ⟨36, .blank, none, #[], #[""], #[]⟩,
+    ⟨37, .continuation, some ⟨"397-2", #[#[]], #["outline_and_text"], 1, 35⟩, #[], #["The Schedule referred to in this chapter, at the end of this chapter, shall form part of this chapter,", "and each entry in a column of such a Schedule shall be read in conjunction with the entry or", "entries across therefrom and not otherwise."], #[]⟩,
+    ⟨40, .blank, none, #[], #[""], #[]⟩,
+    ⟨41, .sectionHeading, some ⟨"397-3", #[#[]], #["outline_and_text"], 1, 41⟩, #[], #["§ 397-3. Offences."], #[]⟩,
+    ⟨42, .blank, none, #[], #[""], #[]⟩,
+    ⟨43, .continuation, some ⟨"397-3", #[#[]], #["outline_and_text"], 1, 41⟩, #[], #["Any person violating any of the provisions of this chapter is guilty of an offence and on", "conviction is liable to a penalty as outlined in the Highway Traffic Act."], #[]⟩,
+    ⟨45, .blank, none, #[], #[""], #[]⟩,
+    ⟨46, .sectionHeading, some ⟨"397-4", #[#[]], #["outline_and_text"], 1, 46⟩, #[], #["§ 397-4. Conflicting provisions."], #[]⟩,
+    ⟨47, .blank, none, #[], #[""], #[]⟩,
+    ⟨48, .continuation, some ⟨"397-4", #[#[]], #["outline_and_text"], 1, 46⟩, #[], #["Where this chapter conflicts with any other by-law of the City of Toronto, this chapter prevails to", "the extent of the conflict."], #[]⟩,
+    ⟨50, .blank, none, #[], #[""], #[]⟩,
+    ⟨51, .editorial, some ⟨"397-4", #[#[]], #["outline_and_text"], 1, 46⟩, #[], #["1", "  Editor's Note: This by-law was passed under the authority of section 214.1 of the Highway Traffic Act, R.S.O. 1990, c. H.8. This by-law", "came into force on January 1, 1999."], #[]⟩,
+    ⟨54, .blank, none, #[], #["", ""], #[]⟩,
+    ⟨56, .pageFurniture, none, #[], #["                                                                 397-1                                                October 4, 2001"], #[]⟩,
+    ⟨57, .blank, none, #[], #[""], #[]⟩
+  ]⟩,
+  ⟨2, #[
+    ⟨1, .pageFurniture, none, #[], #["                         TORONTO MUNICIPAL CODE", "                    CHAPTER 397, COMMUNITY SAFETY ZONES"], #[]⟩,
+    ⟨3, .blank, none, #[], #[""], #[]⟩,
+    ⟨4, .divisionHeading, none, #[], #["                               SCHEDULE A"], #[]⟩,
+    ⟨5, .unassigned, none, #[], #["                          COMMUNITY SAFETY ZONES"], #[]⟩,
+    ⟨6, .blank, none, #[], #[""], #[]⟩,
+    ⟨7, .unassigned, none, #[], #["                                                         (Column 4)", "                                                         PROHIBITED   (Column 5)", "(Column 1)        (Column 2)   (Column 3)                HOURS AND    PROHIBITED", "HIGHWAY           SIDE         LOCATION                  DAYS         MONTHS"], #[]⟩,
+    ⟨11, .blank, none, #[], #[""], #[]⟩,
+    ⟨12, .unassigned, none, #[], #["Annette Street    Both         In the vicinity of St.    Anytime      January to", "                               Cecilia's Public School                December,", "                               between Clendenan                      inclusive", "                               Avenue and", "                               Runnymede Road"], #[]⟩,
+    ⟨17, .blank, none, #[], #[""], #[]⟩,
+    ⟨18, .unassigned, none, #[], #["Bathurst Street   Both         Between a point 100       Anytime      January to", "                               metres south of                        December,", "                               Greenwin Village Road                  inclusive", "                               and the north limit of", "                               Steeles Avenue West"], #[]⟩,
+    ⟨23, .blank, none, #[], #[""], #[]⟩,
+    ⟨24, .unassigned, none, #[], #["Bathurst Street   Both         Between Hounslow          Anytime      January to", "                               Avenue and Kenton                      December,", "                               Drive                                  inclusive"], #[]⟩,
+    ⟨27, .blank, none, #[], #[""], #[]⟩,
+    ⟨28, .unassigned, none, #[], #["Dundas Street     Both         Between Montgomery        Anytime      January to", "West                           Road and a point 100                   December,", "                               metres east of Old Oak                 inclusive", "                               Drive"], #[]⟩,
+    ⟨32, .blank, none, #[], #[""], #[]⟩,
+    ⟨33, .unassigned, none, #[], #["East Avenue       Both         Between Lawrence          Anytime      January to", "                               Avenue East and Island                 December,", "                               Road                                   inclusive"], #[]⟩,
+    ⟨36, .blank, none, #[], #[""], #[]⟩,
+    ⟨37, .unassigned, none, #[], #["Finch Avenue      Both         Between Goldfinch         Anytime      January to", "West                           Court and Endell                       December,", "                               Avenue                                 inclusive"], #[]⟩,
+    ⟨40, .blank, none, #[], #[""], #[]⟩,
+    ⟨41, .unassigned, none, #[], #["Keele Street      Both         Between Bloor Street      Anytime      January to", "                               West and Annette                       December,", "                               Street                                 inclusive"], #[]⟩,
+    ⟨44, .blank, none, #[], #[""], #[]⟩,
+    ⟨45, .unassigned, none, #[], #["O'Connor Drive    Both         Between Pape Avenue       Anytime      January to", "                               and Woodbine Avenue                    December,", "                                                                      inclusive"], #[]⟩,
+    ⟨48, .blank, none, #[], #["", "", ""], #[]⟩,
+    ⟨51, .pageFurniture, none, #[], #["                                         397-2                           October 4, 2001"], #[]⟩,
+    ⟨52, .blank, none, #[], #[""], #[]⟩
+  ]⟩,
+  ⟨3, #[
+    ⟨1, .pageFurniture, none, #[], #["                        TORONTO MUNICIPAL CODE", "                   CHAPTER 397, COMMUNITY SAFETY ZONES"], #[]⟩,
+    ⟨3, .blank, none, #[], #[""], #[]⟩,
+    ⟨4, .unassigned, none, #[], #["                                                      (Column 4)", "                                                      PROHIBITED   (Column 5)", "(Column 1)       (Column 2)   (Column 3)              HOURS AND    PROHIBITED", "HIGHWAY          SIDE         LOCATION                DAYS         MONTHS"], #[]⟩,
+    ⟨8, .blank, none, #[], #[""], #[]⟩,
+    ⟨9, .unassigned, none, #[], #["Parkside Drive   Both         Between Lake Shore      Anytime      January to", "                              Boulevard West and                   December,", "                              Bloor Street West                    inclusive"], #[]⟩,
+    ⟨12, .blank, none, #[], #[""], #[]⟩,
+    ⟨13, .unassigned, none, #[], #["Scarlett Road    Both         Between St. Clair       Anytime      January to", "                              Avenue West and                      December,", "                              Eglinton Avenue West                 inclusive"], #[]⟩,
+    ⟨16, .blank, none, #[], #[""], #[]⟩,
+    ⟨17, .unassigned, none, #[], #["Steeles Avenue   Both         Between a point 100     Anytime      January to", "West                          metres west of                       December,", "                              Carpenter Road and a                 inclusive", "                              point 100 metres east", "                              of Bathurst Street"], #[]⟩,
+    ⟨22, .blank, none, #[], #[""], #[]⟩,
+    ⟨23, .unassigned, none, #[], #["Weston Road     Both          Between Sheppard        Anytime      January to"], #[]⟩,
+    ⟨24, .editorial, none, #[], #["[Added 2000-                  Avenue West and Finch                December,", "08-03 by By-law               Avenue West                          inclusive", "No. 543-2000]"], #[]⟩,
+    ⟨27, .blank, none, #[], #[""], #[]⟩,
+    ⟨28, .unassigned, none, #[], #["Weston Road     Both          Between Walsh Avenue    Anytime      January to"], #[]⟩,
+    ⟨29, .editorial, none, #[], #["[Added 1999-                  and Sheppard Avenue                  December,", "11-25 by By-law               West                                 inclusive", "No. 785-1999;", "amended 2001-", "10-04 by By-law", "No. 860-2001]"], #[]⟩,
+    ⟨35, .blank, none, #[], #["", "", "", ""], #[]⟩,
+    ⟨39, .pageFurniture, none, #[], #["                                        397-3                         October 4, 2001"], #[]⟩,
+    ⟨40, .blank, none, #[], #[""], #[]⟩
+  ]⟩
+]⟩
+
+end TorontoCompiled.C397.P1

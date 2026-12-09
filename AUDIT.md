@@ -146,9 +146,9 @@ the source page before promoting a queue entry to a reviewed finding.
 If the pinned data changes, inspect the report diff and recheck the
 affected sources before updating the baseline.
 
-To inspect TO-002 in Lean, use the [local compilation instructions](docs/COMPILED-LAW.md)
-and run `python3 tools/compile_law.py --inspect 349-5 --text` against the
-generated corpus. For TO-001's bounded assertions and TO-003's locator
+To inspect TO-002 directly in Lean, run
+`python3 tools/compile_law.py --inspect 349-5 --published --text` against
+the [checked-in chapter corpus](docs/COMPILED-LAW.md). For TO-001's bounded assertions and TO-003's locator
 controls, run `./tools/verify.sh`. To separately replay the printed citations from four public source PDFs:
 
 ```sh

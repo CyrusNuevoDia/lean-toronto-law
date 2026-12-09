@@ -51,5 +51,6 @@ fresh baseline, use the separate refresh instructions in the
 Keep raw PDFs, HTML, and open-data JSON outside the checkout even after the
 checks pass. `.gitignore` also excludes `.source-cache/`,
 `publisher-exports/`, and raw file locations as a safeguard, not permission
-to put source files in Git. Read [the rights notice](../NOTICE.md) before
+to put original publisher files in Git. The [public Lean release](COMPILED-LAW.md)
+is separate from the source cache. Read [the rights notice](../NOTICE.md) before
 sharing any source material.

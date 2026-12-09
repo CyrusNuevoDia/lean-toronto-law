@@ -3,8 +3,9 @@
 See the [reviewed findings and candidate queues](../AUDIT.md) for individual
 discrepancies and the limits of each result.
 
-The pinned capture is 2026-12-09 UTC. This repo tracks factual extracted
-metadata, not copies of the website or its chapter/enactment texts. The exact
+The pinned capture is 2026-12-09 UTC. This index audit tracks factual
+extracted metadata, not copies of the website or its enactment texts.
+[Chapter text is published separately as Lean](COMPILED-LAW.md). The exact
 byte hashes and lengths of each independently fetched page are in
 [`data/catalogue.json`](../data/catalogue.json). The data is normalized:
 whitespace and Unicode are canonical, City PDF links are upgraded to HTTPS,

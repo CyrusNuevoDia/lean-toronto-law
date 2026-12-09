@@ -70,7 +70,8 @@ checks false on May 21 and September 29 and true on September 30 for this
   pages. They are diagnostic controls, not a city-wide precision estimate.
   One initially mislocated traffic heading failed the control and drove a
   fix for repeated contents labels.
-- Underlying PDFs and full legal prose are not committed. Exact source-byte
+- Underlying PDFs are not committed. The [separate Lean release](COMPILED-LAW.md)
+  contains the chapter PDF text layer, not the original files. Exact source-byte
   replay requires the original inputs or a fresh acquisition with identical
   source bytes. Zoning, printed traffic schedules and the City's open-data
   traffic export are covered by the [separately bounded companion audit](COMPANION.md).
