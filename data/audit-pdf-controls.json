@@ -1,0 +1,41 @@
+{
+  "checked_utc_date": "2026-12-09",
+  "documents": {
+    "1065-2022": {
+      "bytes": 651298,
+      "citation": "349-4B",
+      "file": "2022-law1065.pdf",
+      "locus": "section 1B, replacement section 349-5C",
+      "page": 2,
+      "sha256": "714144cbb61bce31780897144fac34d47fdfc335ed311312b099afd8d40dfd23",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2022/law1065.pdf"
+    },
+    "333-2021(LPAT)": {
+      "bytes": 1365099,
+      "citation": "40.10.2040(1)",
+      "file": "2021-law0333.pdf",
+      "locus": "section 5, Exception CR 347, paragraph (B)",
+      "page": 2,
+      "sha256": "ebdb58e621597d56aa428488eec72c089d5053227baf1ef0747795254d4a96d5",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2021/law0333.pdf"
+    },
+    "803-2013": {
+      "bytes": 242341,
+      "citation": "349-4B",
+      "file": "2013-law0803.pdf",
+      "locus": "section 349-5C",
+      "page": 8,
+      "sha256": "f36df0466ac8a0fb23064ccce408f16e96ba6b503cacfc47075a045213ba4c18",
+      "url": "https://www.toronto.ca/legdocs/bylaws/2013/law0803.pdf"
+    },
+    "zoning-consolidation-part-3": {
+      "bytes": 18073305,
+      "citation": "40.10.2040(1)",
+      "file": "zoning-consolidation-part-3.pdf",
+      "locus": "Part 3, Exception CR 347(B), printed page 2053",
+      "page": 333,
+      "sha256": "3c7c6c38f0140902e7c410a93ce3180f694279ced86d56ba739c473adaf6ed1a",
+      "url": "https://www.toronto.ca/wp-content/uploads/2018/07/90a5-City-Planning-Zoning-Zoning-By-law-Part-3.pdf"
+    }
+  }
+}

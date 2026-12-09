@@ -6,6 +6,10 @@ typed Lean values, with pages, sections, and visible clause labels.
 For selected rules, it also gives Lean exact inputs and outcomes to
 check.
 
+[Read the audit findings and review queues](AUDIT.md). The audit shows
+where the City's publications disagree, where a citation doesn't lead to
+the expected rule, and where the sources don't support a conclusion.
+
 ## Read a compiled rule
 
 In the [Animals chapter, page 10][animals], the section on rabbits and
@@ -98,6 +102,7 @@ lake exe toronto-law repeal-832 20260930
 ## Look up a source or verify the build
 
 ```sh
+python3 tools/audit_findings.py report
 lake exe toronto-law audit
 lake exe toronto-law chapter 591
 python3 tools/provisions.py lookup 27-18.4

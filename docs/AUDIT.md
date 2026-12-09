@@ -1,5 +1,8 @@
 # Snapshot and source audit
 
+See the [reviewed findings and candidate queues](../AUDIT.md) for individual
+discrepancies and the limits of each result.
+
 The pinned capture is 2026-12-09 UTC. This repo tracks factual extracted
 metadata, not copies of the website or its chapter/enactment texts. The exact
 byte hashes and lengths of each independently fetched page are in

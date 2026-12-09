@@ -26,7 +26,7 @@ implicit references, PDFs, map geometry, property applicability, all later
 enactments, former-city zoning, or tribunal appeal status. Multiple occurrences
 of a label across pages do not prove duplicate laws.
 
-**Confirmed reference defect to review:** [Exception CR 347](https://www.toronto.ca/zoning/bylaw_amendments/ZBL_NewProvision_Chapter900_11.htm#900.11.10(347))
+**[Confirmed source discrepancy (TO-001)](../AUDIT.md#to-001-zoning-exception-cites-an-unindexed-number):** [Exception CR 347](https://www.toronto.ca/zoning/bylaw_amendments/ZBL_NewProvision_Chapter900_11.htm#900.11.10(347))
 prints **40.10.2040(1)**. The City-posted [By-law 333-2021 (LPAT), page 2](https://www.toronto.ca/legdocs/bylaws/2021/law0333.pdf#page=2)
 prints the same identifier, so this is not only an HTML consolidation typo.
 The captured official [CR permitted-building-types provision](https://www.toronto.ca/zoning/bylaw_amendments/ZBL_NewProvision_Chapter40_10.htm#40.10.20.40(1))

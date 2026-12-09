@@ -1,0 +1,211 @@
+{
+  "captured_at": {
+    "indexes": "2026-12-09T06:43:58+00:00",
+    "municipal": "2026-12-09T15:24:17+00:00",
+    "zoning": "2026-12-09T15:22:26+00:00"
+  },
+  "counts": {
+    "catalogue_chapters": 129,
+    "differing_catalogue_rows": 12,
+    "marked_municipal_references": 3248,
+    "municipal_body_by_result": {
+      "ambiguous_locator": 37,
+      "other_chapter_observed": 26,
+      "outside_captured_chapter_universe": 17,
+      "parent_only_subdivision_unchecked": 1344,
+      "target_printed_reserved_or_repealed": 9,
+      "unresolved_in_captured_chapter": 20,
+      "within_chapter_observed": 1217
+    },
+    "municipal_body_candidates": 2670,
+    "parsed_chapter_pdfs": 128,
+    "physical_pages": 2742,
+    "zoning_explicit_links_by_result": {
+      "found": 2185
+    },
+    "zoning_heuristic_by_result": {
+      "ambiguous_named_anchor": 4506,
+      "exactly_one_named_anchor": 4296,
+      "not_indexed_in_capture": 45,
+      "only_a_parent_anchor_found": 1961
+    },
+    "zoning_heuristic_candidates": 10808,
+    "zoning_pages": 158
+  },
+  "findings": [
+    {
+      "comparator_not_substitution": "40.10.20.40(1)",
+      "id": "TO-001",
+      "kind": "source_discrepancy",
+      "printed": "40.10.2040(1)",
+      "sources": [
+        {
+          "sha256": "6ff7813e322e3a685515cd916babc2a043ebbdb48e254cf99dbe6074cd5f99d0",
+          "url": "https://www.toronto.ca/zoning/bylaw_amendments/ZBL_NewProvision_Chapter900_11.htm#900.11.10(347)"
+        },
+        {
+          "locus": "333-2021(LPAT), section 5, Exception CR 347, paragraph (B)",
+          "sha256": "ebdb58e621597d56aa428488eec72c089d5053227baf1ef0747795254d4a96d5",
+          "url": "https://www.toronto.ca/legdocs/bylaws/2021/law0333.pdf#page=2"
+        },
+        {
+          "locus": "zoning-consolidation-part-3, Part 3, Exception CR 347(B), printed page 2053",
+          "sha256": "3c7c6c38f0140902e7c410a93ce3180f694279ced86d56ba739c473adaf6ed1a",
+          "url": "https://www.toronto.ca/wp-content/uploads/2018/07/90a5-City-Planning-Zoning-Zoning-By-law-Part-3.pdf#page=333"
+        },
+        {
+          "sha256": "99b6cb67a9a6add42aa244941c3fee54b99d9b25fb70ff07c8462e79cc11b1b9",
+          "url": "https://www.toronto.ca/zoning/bylaw_amendments/ZBL_NewProvision_Chapter40_10.htm#40.10.20.40(1)"
+        }
+      ],
+      "status": "open",
+      "title": "Zoning exception cites an unindexed number"
+    },
+    {
+      "comparator_not_substitution": "349-5B",
+      "id": "TO-002",
+      "kind": "reference_candidate",
+      "printed": "349-4B",
+      "sources": [
+        {
+          "locus": "349-5C",
+          "printed_editions": [
+            "September 1, 2026"
+          ],
+          "sha256": "cd0e0ef37e88d020ff2a616d2aa271febf0962613df0c0c0ce1c4d20cf1544ca",
+          "url": "https://www.toronto.ca/legdocs/municode/1184_349.pdf#page=10"
+        },
+        {
+          "locus": "349-4B",
+          "printed_editions": [
+            "September 1, 2026"
+          ],
+          "sha256": "cd0e0ef37e88d020ff2a616d2aa271febf0962613df0c0c0ce1c4d20cf1544ca",
+          "url": "https://www.toronto.ca/legdocs/municode/1184_349.pdf#page=7"
+        },
+        {
+          "locus": "349-5B",
+          "printed_editions": [
+            "September 1, 2026"
+          ],
+          "sha256": "cd0e0ef37e88d020ff2a616d2aa271febf0962613df0c0c0ce1c4d20cf1544ca",
+          "url": "https://www.toronto.ca/legdocs/municode/1184_349.pdf#page=9"
+        },
+        {
+          "locus": "803-2013, section 349-5C",
+          "sha256": "f36df0466ac8a0fb23064ccce408f16e96ba6b503cacfc47075a045213ba4c18",
+          "url": "https://www.toronto.ca/legdocs/bylaws/2013/law0803.pdf#page=8"
+        },
+        {
+          "locus": "1065-2022, section 1B, replacement section 349-5C",
+          "sha256": "714144cbb61bce31780897144fac34d47fdfc335ed311312b099afd8d40dfd23",
+          "url": "https://www.toronto.ca/legdocs/bylaws/2022/law1065.pdf#page=2"
+        }
+      ],
+      "status": "open",
+      "title": "Rescue-group clause cites a different exemption"
+    },
+    {
+      "id": "TO-003",
+      "kind": "reference_candidate",
+      "positive_control_not_substitution": "591-3.2",
+      "printed": "591-10H",
+      "sources": [
+        {
+          "locus": "27-18.4A(3)",
+          "printed_editions": [
+            "June 25, 2026"
+          ],
+          "sha256": "0f8b0311edb1bd4ff5df19bf0af51b1e0af9e1bcec094f679e490d9af94389a4",
+          "url": "https://www.toronto.ca/legdocs/municode/1184_027.pdf#page=89"
+        },
+        {
+          "locus": "591-3.2",
+          "printed_editions": [
+            "November 14, 2024"
+          ],
+          "sha256": "1a469ff858c82fabb395cb77039dcbf6d9cdbf98101bb6a6ce3ff1a4c0c11600",
+          "url": "https://www.toronto.ca/legdocs/municode/1184_591.pdf#page=10"
+        }
+      ],
+      "status": "open",
+      "title": "Council delegation cites an unindexed noise section"
+    },
+    {
+      "clerk_label": "Reserved",
+      "id": "TO-004",
+      "kind": "source_discrepancy",
+      "public_label": "Videotape Stores, Licensing",
+      "sources": [
+        {
+          "sha256": "44314a095de2c75790453161995150dde63ffe1287146c6455f4879dc5a63e7a",
+          "url": "https://www.toronto.ca/legdocs/bylaws/lawmcode.htm"
+        },
+        {
+          "sha256": "de673dd3a3203490b85336d9d23eda66af11dbd3e25c80a24eb75fb97342d20c",
+          "url": "https://www.toronto.ca/city-government/by-laws-municipal-code/municipal-code/"
+        },
+        {
+          "locus": "Chapter PDF says Reserved; notes repeal by 507-2026 effective September 30, 2026.",
+          "sha256": "3bb9e2fe3dc32a9d3c76737d5ed260ec4932e3c8a1dadfa1bd0e0dacefeecf6c",
+          "url": "https://www.toronto.ca/legdocs/municode/1184_832.pdf#page=1"
+        },
+        {
+          "locus": "By-law 507-2026 section 2 repeals Chapter 832 and section 3 names September 30, 2026 as the effective date.",
+          "sha256": "89adb4b4867b295e9a89eec7e8ce848408b32802e3e677a11eb5590914adca5a",
+          "url": "https://www.toronto.ca/legdocs/bylaws/2026/law0507.pdf#page=2"
+        }
+      ],
+      "status": "closed_explained",
+      "title": "Chapter 832 has a stale public index label"
+    },
+    {
+      "clerk_pdf": "https://www.toronto.ca/legdocs/municode/1184_219.pdf",
+      "id": "TO-005",
+      "kind": "source_discrepancy",
+      "public_pdf": null,
+      "sources": [
+        {
+          "sha256": "44314a095de2c75790453161995150dde63ffe1287146c6455f4879dc5a63e7a",
+          "url": "https://www.toronto.ca/legdocs/bylaws/lawmcode.htm"
+        },
+        {
+          "sha256": "de673dd3a3203490b85336d9d23eda66af11dbd3e25c80a24eb75fb97342d20c",
+          "url": "https://www.toronto.ca/city-government/by-laws-municipal-code/municipal-code/"
+        },
+        {
+          "locus": "Document header identifies Chapter 219, Records, Corporate (Local Boards).",
+          "sha256": "a1dd970718f74a48410ce2b03dd51fc8f444e6424a57106db2def4b72f0b1884",
+          "url": "https://www.toronto.ca/legdocs/municode/1184_219.pdf#page=1"
+        }
+      ],
+      "status": "open",
+      "title": "Chapter 219 links to a PDF in only one index"
+    },
+    {
+      "clerk_pdf": null,
+      "id": "TO-006",
+      "kind": "coverage_gap",
+      "public_pdf": null,
+      "sources": [
+        {
+          "sha256": "44314a095de2c75790453161995150dde63ffe1287146c6455f4879dc5a63e7a",
+          "url": "https://www.toronto.ca/legdocs/bylaws/lawmcode.htm"
+        },
+        {
+          "sha256": "de673dd3a3203490b85336d9d23eda66af11dbd3e25c80a24eb75fb97342d20c",
+          "url": "https://www.toronto.ca/city-government/by-laws-municipal-code/municipal-code/"
+        },
+        {
+          "locus": "By-law 1513-2025 enacts Chapter 611. Section 2 names May 1, 2027 as the coming-into-force date.",
+          "sha256": "2e18951c1284903ca1f38c98523815b160ba0bdc068a71ffb08615ed559a32f3",
+          "url": "https://www.toronto.ca/legdocs/bylaws/2025/law1513.pdf#page=1"
+        }
+      ],
+      "status": "open",
+      "title": "Chapter 611 lacks a consolidated PDF link in both indexes"
+    }
+  ],
+  "schema": 1,
+  "scope": "Pinned publication audit: not a finding of invalid law or an official correction."
+}

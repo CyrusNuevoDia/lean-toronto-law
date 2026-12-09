@@ -5,6 +5,7 @@ is not an official consolidation, legal authority, or compliance engine. Start
 with [the README](README.md) and [the acceptance checks](GOAL.md). Read the
 relevant audit before changing extraction or proofs:
 
+- [Reviewed findings and candidate queues](AUDIT.md).
 - [Chapter indexes and drift](docs/AUDIT.md); [archive ID history](docs/ENACTMENTS.md).
 - [Municipal Code PDFs, section locators, and citations](docs/PROVISIONS.md).
 - [Separate zoning and traffic publications](docs/COMPANION.md).
@@ -60,6 +61,10 @@ relevant audit before changing extraction or proofs:
   pair changed boundary cases with a rejected false result. Do not replace a
   kernel check with a Python assertion; each tests a different link in the
   evidence chain.
+- For a reviewed finding, preserve its stable ID and exact printed citation.
+  Keep documented status separate from extraction outcomes. If the tracked
+  evidence changes, inspect `python3 tools/audit_findings.py report` and recheck
+  the publisher before updating `results/findings.json`.
 - Run `./tools/verify.sh` from a clean checkout and exercise the actual
   `lake exe toronto-law` or Python command affected by the change. Include
   generated-data checks, negative fixtures, and any justified coverage change
